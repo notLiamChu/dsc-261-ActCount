@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SD3.5 Block 20 - cumulative PCA energy</title>
+<style>
+:root{color-scheme:dark;font:14px/1.5 system-ui,sans-serif;background:#0d1320;color:#e8eef8}
+*{box-sizing:border-box}body{margin:0}header{padding:24px 28px;background:#131d30;border-bottom:1px solid #2b3b54}
+h1{font-size:23px;margin:0 0 5px}p{margin:5px 0;color:#b6c6db}.tag{display:inline-block;padding:2px 8px;border:1px solid #3c5372;border-radius:999px;color:#c8def9;font-size:12px}
+.bar{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:18px}select{background:#23324b;color:#fff;border:1px solid #49617f;border-radius:6px;padding:6px}
+main{padding:22px;overflow:auto}.grid{display:grid;grid-template-columns:170px repeat(6,minmax(145px,1fr)) 230px;gap:10px;min-width:1320px;align-items:start}
+.head{color:#a9c9ed;font-weight:700;text-align:center;padding:8px}.label{padding:12px;border:1px solid #324762;background:#17243a;border-radius:8px;position:sticky;left:0;z-index:2}
+.label strong{display:block;font-size:16px}.label small{display:block;color:#a8b8cd;margin-top:5px;word-break:break-all}
+.tile{padding:7px;background:#18243a;border:1px solid #30425c;border-radius:8px;text-align:center;cursor:pointer}
+.tile:hover{border-color:#83b8f6}.tile img{display:block;width:100%;aspect-ratio:1;object-fit:contain;border-radius:3px;background:#111b2d}
+.tile.final img{image-rendering:auto}.foot{padding:0 22px 25px;color:#afc3d8;max-width:1100px}
+dialog{background:#121e31;color:#e8eef8;border:1px solid #6883a8;border-radius:12px;max-width:min(90vw,850px)}dialog img{display:block;max-width:80vw;max-height:75vh;margin:auto}dialog button{float:right;background:#344a66;color:white;border:0;border-radius:5px;padding:5px 9px;cursor:pointer}
+</style></head><body>
+<header><span class="tag">SD3.5 Medium - Block 20 - one object/count cell</span><h1>Cumulative PCA energy through time</h1>
+<p id="summary"></p><div class="bar"><label>View <select id="mode"><option value="energy">Cumulative energy (shared scale)</option><option value="energy_local">Cumulative energy (per-cutoff scale)</option><option value="rgb">PC 1-3 RGB structure</option></select></label><label>Include PCs 1 through <select id="cutoff"></select></label><span id="variance"></span></div></header>
+<main><div class="grid" id="grid"></div></main><p class="foot">A frozen 48-component PCA basis is fitted from separate reference images at 0-20% only, then applied to these five trajectories at every stage. The heat map at cutoff k is the length of each pixel's centered feature projection onto PCs 1 through k: sqrt(sum(score_i^2)). A single reference-derived color scale makes stages and cutoffs comparable. Per-cutoff scale reveals weaker early structure but changes the color scale as k changes. The variance percentage above describes the reference pixels as a whole; it is not a per-pixel correctness score. PC 1-3 RGB is an optional view of three signed coordinates. The basis never uses features or final images from the five displayed seeds. "0%" is the first denoiser call on initial noise. Click a tile to enlarge it.</p>
+<dialog id="zoom"><button id="close">Close</button><p id="zoomtitle"></p><img id="zoomimg" alt="Enlarged feature or final image"></dialog>
+<script>const data=__DATA__;const grid=document.getElementById('grid');const mode=document.getElementById('mode');const cutoff=document.getElementById('cutoff');
+for(let k=3;k<=48;k+=3){const o=document.createElement('option');o.value=String(k);o.textContent=String(k);cutoff.append(o)}
+document.getElementById('summary').textContent=`${data.rows.length} seeds - ${data.object_class}, target ${data.target_count} - ${data.reference_count} separate reference images - ${data.model}`;
+function updateVariance(){const k=Number(cutoff.value);document.getElementById('variance').textContent=mode.value==='rgb'?'PC 1-3 RGB structure (signed PCA coordinates)':`PCs 1-${k} capture ${data.cumulative_variance[k/3-1]}% of reference sampled-pixel variance`;cutoff.disabled=mode.value==='rgb'}
+function head(t){const e=document.createElement('div');e.className='head';e.textContent=t;grid.append(e)}
+function tile(src,title,final=false){const e=document.createElement('div');e.className='tile'+(final?' final':'');const im=document.createElement('img');im.src=src;im.alt=title;e.append(im);e.onclick=()=>{document.getElementById('zoomtitle').textContent=title;document.getElementById('zoomimg').src=src;document.getElementById('zoom').showModal()};grid.append(e)}
+function render(){updateVariance();grid.replaceChildren();head('Seed');data.stages.forEach(s=>head(s+'%'));head('Final image');for(const row of data.rows){const lab=document.createElement('div');lab.className='label';const a=document.createElement('strong');a.textContent=row.id;const b=document.createElement('small');b.textContent='seed '+row.seed;lab.append(a,b);grid.append(lab);data.stages.forEach(s=>{const key=mode.value==='rgb'?'rgb':mode.value+'_'+cutoff.value;tile(row.maps[String(s)][key],`${row.id} - ${s}% - ${mode.value==='rgb'?'PC 1-3 RGB':'PCs 1-'+cutoff.value+' energy'} - ${mode.selectedOptions[0].textContent}`)});tile(row.final,`${row.id} - final image`,true)}}
+mode.onchange=render;cutoff.onchange=render;document.getElementById('close').onclick=()=>document.getElementById('zoom').close();render();</script></body></html>

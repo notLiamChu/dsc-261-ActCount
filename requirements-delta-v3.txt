@@ -1,0 +1,8 @@
+# Use with Delta's pytorch-conda/2.8 module; PyTorch comes from the module.
+diffusers==0.37.0
+transformers>=4.57,<5
+accelerate>=1.0,<2
+safetensors>=0.4,<1
+Pillow>=10,<13
+sentencepiece==0.2.3
+protobuf>=7.36.1,<8
