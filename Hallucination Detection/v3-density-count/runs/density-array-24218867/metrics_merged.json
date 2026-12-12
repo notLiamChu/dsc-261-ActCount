@@ -1,0 +1,102 @@
+{
+  "cv": [
+    {
+      "model": "direct-cnn",
+      "n_heatmap": 384,
+      "heatmap_mae": 0.9011336682985226,
+      "heatmap_exact": 0.3411458333333333,
+      "n_final": 347,
+      "final_mae": 0.9052507238360578,
+      "final_exact": 0.345821325648415,
+      "correctness_auc": 0.6593727977448908,
+      "within_cell_auc": 0.6111111111111112,
+      "within_cell_pairs": 72
+    },
+    {
+      "model": "point-unet",
+      "n_heatmap": 384,
+      "heatmap_mae": 0.6796351068963608,
+      "heatmap_exact": 0.484375,
+      "n_final": 347,
+      "final_mae": 0.6754205687245306,
+      "final_exact": 0.5014409221902018,
+      "correctness_auc": 0.6728682170542636,
+      "within_cell_auc": 0.5972222222222222,
+      "within_cell_pairs": 72
+    },
+    {
+      "model": "human-heatmap",
+      "n_heatmap": 384,
+      "heatmap_mae": 0.0,
+      "heatmap_exact": 1.0,
+      "n_final": 347,
+      "final_mae": 0.037463976945244955,
+      "final_exact": 0.9711815561959655,
+      "correctness_auc": 0.9807963354474982,
+      "within_cell_auc": 0.9791666666666666,
+      "within_cell_pairs": 72
+    },
+    {
+      "model": "target-only",
+      "n_heatmap": 384,
+      "heatmap_mae": 0.5651041666666666,
+      "heatmap_exact": 0.5885416666666666,
+      "n_final": 347,
+      "final_mae": 0.49855907780979825,
+      "final_exact": 0.6195965417867435,
+      "correctness_auc": 0.5,
+      "within_cell_auc": 0.5,
+      "within_cell_pairs": 72
+    }
+  ],
+  "test": [
+    {
+      "model": "direct-cnn",
+      "n_heatmap": 98,
+      "heatmap_mae": 0.6963948035726741,
+      "heatmap_exact": 0.4897959183673469,
+      "n_final": 89,
+      "final_mae": 0.6932121475091141,
+      "final_exact": 0.5168539325842697,
+      "correctness_auc": 0.7912032355915066,
+      "within_cell_auc": 0.6363636363636364,
+      "within_cell_pairs": 11
+    },
+    {
+      "model": "point-unet",
+      "n_heatmap": 98,
+      "heatmap_mae": 0.5597715961689852,
+      "heatmap_exact": 0.6122448979591837,
+      "n_final": 89,
+      "final_mae": 0.5379953679074062,
+      "final_exact": 0.6292134831460674,
+      "correctness_auc": 0.7487360970677452,
+      "within_cell_auc": 0.5454545454545454,
+      "within_cell_pairs": 11
+    },
+    {
+      "model": "human-heatmap",
+      "n_heatmap": 98,
+      "heatmap_mae": 0.0,
+      "heatmap_exact": 1.0,
+      "n_final": 89,
+      "final_mae": 0.02247191011235955,
+      "final_exact": 0.9775280898876404,
+      "correctness_auc": 0.9767441860465116,
+      "within_cell_auc": 0.8636363636363636,
+      "within_cell_pairs": 11
+    },
+    {
+      "model": "target-only",
+      "n_heatmap": 98,
+      "heatmap_mae": 0.6224489795918368,
+      "heatmap_exact": 0.5102040816326531,
+      "n_final": 89,
+      "final_mae": 0.5730337078651685,
+      "final_exact": 0.5168539325842697,
+      "correctness_auc": 0.5,
+      "within_cell_auc": 0.5,
+      "within_cell_pairs": 11
+    }
+  ]
+}

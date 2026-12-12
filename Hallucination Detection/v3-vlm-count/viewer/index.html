@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>SD3.5 early numeracy | 20% heatmap counting</title>
+  <style>
+    :root { --bg:#0a111c; --surface:#111d2c; --surface2:#172638; --line:#2a3b4d; --text:#f2f6fb; --muted:#a8b9cb; --dim:#73879a; --vlm:#61dbc5; --human:#f7c36b; --learned:#7ca8f8; --reference:#93a5b9; --bad:#f08391; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:radial-gradient(circle at 85% -10%,#17394a 0,transparent 32%),var(--bg); color:var(--text); font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif; }
+    button { font:inherit; }
+    .wrap { width:min(1180px,calc(100% - 40px)); margin:auto; }
+    header { padding:57px 0 34px; border-bottom:1px solid var(--line); }
+    .eyebrow { color:var(--vlm); font-size:.78rem; letter-spacing:.18em; font-weight:800; text-transform:uppercase; }
+    h1 { max-width:930px; font-size:clamp(2.3rem,5vw,4.4rem); line-height:1.08; letter-spacing:-.055em; margin:15px 0 18px; }
+    .lede { max-width:840px; color:var(--muted); font-size:1.12rem; margin:0; }
+    .meta { display:flex; gap:10px; flex-wrap:wrap; margin-top:26px; }
+    .pill { border:1px solid var(--line); color:var(--muted); background:#101d2a; border-radius:999px; padding:6px 12px; font-size:.81rem; }
+    nav { display:flex; gap:22px; flex-wrap:wrap; padding:16px 0; border-bottom:1px solid var(--line); }
+    nav a { color:var(--muted); text-decoration:none; font-size:.88rem; font-weight:650; }
+    nav a:hover { color:var(--vlm); }
+    main { padding:32px 0 70px; }
+    .controls { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin:0 0 22px; }
+    .segmented { display:inline-flex; padding:4px; border:1px solid var(--line); border-radius:11px; background:#0c1724; }
+    .segmented button { background:transparent; color:var(--muted); border:0; cursor:pointer; padding:8px 15px; border-radius:8px; font-size:.85rem; font-weight:750; }
+    .segmented button.active { background:#264052; color:var(--text); box-shadow:0 1px 5px #0005; }
+    .segmented button:focus-visible, a:focus-visible { outline:2px solid var(--vlm); outline-offset:2px; }
+    .controls-note { color:var(--dim); font-size:.82rem; }
+    .kpis { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; margin-bottom:16px; }
+    .kpi, .panel { border:1px solid var(--line); background:linear-gradient(155deg,#132131,var(--surface)); border-radius:18px; }
+    .kpi { padding:20px 22px; min-height:130px; }
+    .kpi .value { font-size:2.35rem; font-weight:850; letter-spacing:-.045em; line-height:1.1; }
+    .kpi .label { color:var(--muted); font-size:.84rem; margin-top:8px; }
+    .kpi .detail { color:var(--dim); font-size:.75rem; margin-top:4px; }
+    .kpi.vlm .value { color:var(--vlm); }
+    .kpi.human .value { color:var(--human); }
+    .kpi.learned .value { color:var(--learned); }
+    .panel { padding:26px; margin-top:16px; }
+    .panel-head { display:flex; justify-content:space-between; align-items:flex-start; gap:20px; flex-wrap:wrap; margin-bottom:24px; }
+    h2 { font-size:1.36rem; margin:0 0 7px; letter-spacing:-.025em; }
+    h3 { margin:0 0 12px; font-size:1rem; }
+    .sub { color:var(--muted); font-size:.88rem; margin:0; max-width:820px; }
+    .tag { display:inline-flex; align-items:center; border:1px solid var(--line); background:#0d1b2a; border-radius:8px; color:var(--muted); font-size:.77rem; padding:5px 9px; white-space:nowrap; }
+    .legend { display:flex; flex-wrap:wrap; gap:15px; color:var(--muted); font-size:.78rem; margin-bottom:17px; }
+    .dot { display:inline-block; width:9px; height:9px; border-radius:50%; margin-right:6px; }
+    .bar-list { display:grid; gap:14px; }
+    .bar-row { display:grid; grid-template-columns:180px minmax(0,1fr) 102px; align-items:center; gap:16px; }
+    .bar-label { font-weight:680; font-size:.88rem; }
+    .track { position:relative; height:18px; border-radius:5px; background:repeating-linear-gradient(to right,#203144 0,#203144 calc(25% - 1px),#34475a calc(25% - 1px),#34475a 25%); overflow:visible; }
+    .fill { height:100%; border-radius:5px; min-width:1px; }
+    .ci { position:absolute; height:27px; top:-4px; border-left:1px solid #f1f6fb; border-right:1px solid #f1f6fb; pointer-events:none; opacity:.85; }
+    .ci::after { content:""; position:absolute; top:13px; left:0; right:0; border-top:1px solid #f1f6fb; }
+    .bar-value { font-variant-numeric:tabular-nums; font-weight:800; text-align:right; }
+    .bar-value small { display:block; color:var(--dim); font-size:.72rem; font-weight:550; }
+    .axis { display:flex; justify-content:space-between; margin:13px 102px 0 196px; color:var(--dim); font-size:.73rem; }
+    .callout { background:#0d2a32; border-left:3px solid var(--vlm); padding:14px 17px; border-radius:0 10px 10px 0; margin-top:24px; color:#ccebe7; font-size:.9rem; }
+    .two { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+    .agreement { display:grid; grid-template-columns:75px 1fr 1fr; grid-template-rows:25px 1fr 1fr; gap:7px; }
+    .axis-label { color:var(--muted); font-size:.75rem; text-align:center; align-self:center; }
+    .axis-vertical { writing-mode:vertical-rl; transform:rotate(180deg); justify-self:center; font-size:.73rem; color:var(--dim); }
+    .cell { border-radius:11px; padding:15px; min-height:115px; display:flex; flex-direction:column; justify-content:space-between; border:1px solid #ffffff14; }
+    .cell strong { font-size:1.9rem; line-height:1; font-variant-numeric:tabular-nums; }
+    .cell span { font-size:.75rem; color:#d1e0eb; }
+    .cell.both { background:#174e4b; }
+    .cell.human-only { background:#504329; }
+    .cell.vlm-only { background:#22425d; }
+    .cell.neither { background:#492d3c; }
+    .matrix-note { font-size:.8rem; color:var(--muted); margin:16px 0 0; }
+    .breakdown { display:grid; gap:18px; }
+    .group { display:grid; grid-template-columns:115px minmax(0,1fr) 78px; gap:12px; align-items:center; }
+    .group .name { font-weight:700; font-size:.86rem; }
+    .paired { display:grid; gap:3px; }
+    .mini-track { height:11px; background:#203144; border-radius:3px; overflow:hidden; }
+    .mini-fill { height:100%; border-radius:3px; }
+    .group .num { text-align:right; font-weight:750; font-size:.9rem; font-variant-numeric:tabular-nums; }
+    .group .num small { color:var(--dim); display:block; font-weight:500; font-size:.7rem; }
+    .minor { color:var(--dim); font-size:.76rem; margin:17px 0 0; }
+    .historical-table { width:100%; border-collapse:collapse; font-size:.86rem; }
+    .historical-table th { color:var(--muted); font-size:.73rem; letter-spacing:.08em; text-transform:uppercase; text-align:left; padding:11px 10px; border-bottom:1px solid var(--line); }
+    .historical-table td { padding:10px; border-bottom:1px solid #253647; }
+    .historical-table tr:last-child td { border-bottom:0; }
+    .historical-table .score { font-weight:780; font-variant-numeric:tabular-nums; }
+    .historical-table .muted { color:var(--dim); }
+    .method-note { color:var(--muted); font-size:.82rem; }
+    .note-list { display:grid; gap:10px; color:var(--muted); font-size:.84rem; padding-left:18px; }
+    footer { padding:30px 0 54px; border-top:1px solid var(--line); color:var(--dim); font-size:.78rem; }
+    @media (max-width:850px) { .kpis{grid-template-columns:repeat(2,1fr)} .two{grid-template-columns:1fr} .bar-row{grid-template-columns:125px minmax(0,1fr) 78px;gap:9px}.axis{margin-left:134px;margin-right:78px}.panel{padding:20px} }
+    @media (max-width:520px) { .wrap{width:min(100% - 24px,1180px)} header{padding-top:34px} .kpis{gap:8px}.kpi{padding:16px;min-height:115px}.kpi .value{font-size:1.9rem}.bar-row{grid-template-columns:100px minmax(0,1fr) 65px}.bar-label{font-size:.78rem}.bar-value{font-size:.8rem}.axis{margin-left:109px;margin-right:65px}.group{grid-template-columns:82px minmax(0,1fr) 65px}.historical-table{font-size:.76rem} }
+  </style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="eyebrow">SD3.5 Medium · Block 20 · 20% denoising</div>
+  <h1>Counting objects before the image exists</h1>
+  <p class="lede">A frozen 4B vision-language model reads early PCA48 heatmaps far better than our trained small probes. Explore exact final-image counts, human agreement, and where errors concentrate.</p>
+  <div class="meta"><span class="pill">9 object classes · books excluded</span><span class="pill">20% cumulative PCA48 energy</span><span class="pill">No requested count shown to Molmo2</span><span class="pill">Offline, self-contained viewer</span></div>
+</div></header>
+<div class="wrap"><nav aria-label="Sections"><a href="#comparison">Model comparison</a><a href="#agreement">Human × VLM</a><a href="#class">By class</a><a href="#count">By requested count</a><a href="#earlier">Earlier probes</a><a href="#notes">Method notes</a></nav></div>
+<main class="wrap">
+  <div class="controls"><div class="segmented" role="group" aria-label="Dataset partition"><button id="devButton" class="active" type="button" aria-pressed="true">Development</button><button id="testButton" type="button" aria-pressed="false">Test</button></div><div class="controls-note" id="splitNote"></div></div>
+  <div class="kpis" id="kpis" aria-live="polite"></div>
+
+  <section class="panel" id="comparison"><div class="panel-head"><div><h2>Exact final-image count</h2></div><span class="tag" id="comparisonTag"></span></div><div class="legend"><span><i class="dot" style="background:var(--vlm)"></i>Frozen VLM</span><span><i class="dot" style="background:var(--learned)"></i>Trained small model</span><span><i class="dot" style="background:var(--human)"></i>Human annotation</span><span><i class="dot" style="background:var(--reference)"></i>Input-free reference</span></div><div class="bar-list" id="comparisonRows"></div><div class="axis"><span>0%</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span></div></section>
+
+  <section class="panel" id="agreement"><div class="panel-head"><div><h2>Human × Molmo2 agreement</h2><p class="sub">Both counts are compared with the same final image. The human count comes from the 20% heatmap annotation, not from viewing the final image.</p></div><span class="tag" id="agreementTag"></span></div><div class="two"><div><div class="agreement" id="agreementGrid"></div><p class="matrix-note" id="agreementNote"></p></div><div><h3>What the overlap says</h3><p class="sub" id="agreementText"></p><div class="callout" id="gapCallout"></div></div></div></section>
+
+  <div class="two"><section class="panel" id="class"><div class="panel-head"><div><h2>By object class</h2><p class="sub">Molmo2 exact count, grouped by the class named in its prompt.</p></div></div><div class="legend"><span><i class="dot" style="background:var(--vlm)"></i>Matches human heatmap count</span><span><i class="dot" style="background:var(--learned)"></i>Matches final-image count</span></div><div class="breakdown" id="classRows"></div><p class="minor">The two denominators can differ because uncertain final reviews are excluded.</p></section>
+  <section class="panel" id="count"><div class="panel-head"><div><h2>By requested count</h2><p class="sub">Requested count is used for this grouping only. It was hidden from Molmo2 at inference.</p></div></div><div class="legend"><span><i class="dot" style="background:var(--vlm)"></i>Matches human heatmap count</span><span><i class="dot" style="background:var(--learned)"></i>Matches final-image count</span></div><div class="breakdown" id="countRows"></div><p class="minor">Small differences between splits and classes should not be overinterpreted.</p></section></div>
+
+  <section class="panel" id="earlier"><div class="panel-head"><div><h2>Earlier 20% count probes</h2><p class="sub">These were useful development experiments, but they used a different cohort: 432 development examples, rather than the 347 certain final reviews in the main chart. Values are shown separately to avoid a false head-to-head ranking.</p></div><span class="tag">Earlier v3 cohort · n = 432</span></div><div style="overflow-x:auto"><table class="historical-table"><thead><tr><th>Family</th><th>Method</th><th>Development exact count</th><th>Input / caveat</th></tr></thead><tbody id="historicalRows"></tbody></table></div><p class="minor">The original SD3 smoke-v2 experiment is omitted because it used a different generator and dataset. The pretrained density variants are omitted from this chart as requested; their test scores were not reported.</p></section>
+
+  <section class="panel" id="notes"><h2>Reading these results</h2><ul class="note-list"><li>Molmo2-4B was frozen. It saw a resized RGB heatmap and the object class, but not the requested count, final image, or human annotation. Its development score is inference on development IDs, not five-fold training.</li><li>The trained small models used out-of-fold development predictions. Their test scores come from separately fitted final models. The comparison uses the same IDs and certain final reviews, but the training procedures and inputs differ.</li><li>“Human” is the manually annotated 20% heatmap count. Some annotations were revised after final images had been discussed, so this is a reference for readability, not a fully blind reader study.</li><li>Uncertain final reviews and 55 images used to fit the PCA basis are excluded from final-count comparisons. The test partition had been inspected in earlier experiments; regard further model selection from these test numbers as exploratory.</li><li>Exact count is emphasized here. Correctness AUROC is derived after inference by comparing a predicted count to the requested count; it is a different question and is intentionally omitted from the main chart.</li></ul></section>
+</main>
+<footer><div class="wrap">Sources: Molmo2 merge output (jobs 24329113 and 24420171), density-count results (job 24218867), pretrained-density merge (job 24263413), and earlier v3 probe summaries. All numbers are embedded below so this file works offline.</div></footer>
+<script>
+"use strict";
+const data = {
+  dev: {
+    label:"Development", n:347, maps:384,
+    methods:[
+      {name:"Human heatmap count",hits:337,n:347,type:"human"},
+      {name:"Molmo2-4B",hits:290,n:347,type:"vlm"},
+      {name:"Point U-Net",hits:174,n:347,type:"learned"},
+      {name:"Target only",hits:215,n:347,type:"reference"},
+      {name:"Direct CNN",hits:120,n:347,type:"learned"}
+    ],
+    agreement:{both:290,humanOnly:47,vlmOnly:0,neither:10},
+    classes:[
+      ["apple",32,34,32,34],["backpack",42,48,40,46],["bottle",30,32,30,32],
+      ["cat",41,48,32,43],["chair",44,48,42,45],["cup",27,31,22,27],
+      ["dog",34,48,32,45],["toy car",36,48,30,38],["umbrella",37,47,30,37]
+    ],
+    counts:[[3,86,94,82,88],[4,88,95,77,84],[5,77,100,71,91],[6,72,95,60,84]],
+    parsed:382, auc:0.878
+  },
+  test: {
+    label:"Test", n:89, maps:98,
+    methods:[
+      {name:"Human heatmap count",hits:87,n:89,type:"human"},
+      {name:"Molmo2-4B",hits:77,n:89,type:"vlm"},
+      {name:"Point U-Net",hits:56,n:89,type:"learned"},
+      {name:"Target only",hits:46,n:89,type:"reference"},
+      {name:"Direct CNN",hits:46,n:89,type:"learned"}
+    ],
+    agreement:{both:75,humanOnly:12,vlmOnly:2,neither:0},
+    classes:[
+      ["apple",11,11,11,11],["backpack",8,12,7,11],["bottle",5,7,6,7],
+      ["cat",10,12,10,11],["chair",12,12,11,11],["cup",8,8,8,8],
+      ["dog",10,12,10,12],["toy car",8,12,8,9],["umbrella",8,12,6,9]
+    ],
+    counts:[[3,23,25,23,24],[4,18,23,17,20],[5,20,25,20,23],[6,19,25,17,22]],
+    parsed:96, auc:0.958
+  },
+  earlier:[
+    ["Raw Block-20", "Target-count baseline",.590,"No image features"],
+    ["Raw Block-20", "Prompt residual",.574,"Class + target prior"],
+    ["Raw Block-20", "Linear ridge",.544,"Projected activations"],
+    ["Raw Block-20", "CNN",.525,"Projected activations"],
+    ["Raw Block-20", "Conv-RFM-lite",.488,"Approximate random-feature model"],
+    ["Energy-map CNN", "Energy PCs 1–3",.521,"Cumulative PCA energy"],
+    ["Energy-map CNN", "Energy PCs 1–12",.495,"Cumulative PCA energy"],
+    ["Energy-map CNN", "Energy PCs 1–48",.546,"Cumulative PCA energy"],
+    ["Energy-map CNN", "Energy-all",.567,"Three cumulative maps jointly"],
+    ["MobileNetV3 Small", "Energy, frozen",.532,"ImageNet backbone; head trained"],
+    ["MobileNetV3 Small", "Energy, tuned",.516,"Last backbone blocks tuned"],
+    ["MobileNetV3 Small", "Signed PC1–3, frozen",.556,"ImageNet backbone; head trained"],
+    ["MobileNetV3 Small", "Signed PC1–3, tuned",.556,"Last backbone blocks tuned"]
+  ]
+};
+const $ = id => document.getElementById(id);
+const pct = value => (100*value).toFixed(1)+"%";
+const color = type => ({human:"var(--human)",vlm:"var(--vlm)",learned:"var(--learned)",reference:"var(--reference)"})[type];
+function wilson(k,n) { const z=1.96, p=k/n, d=1+z*z/n, m=(p+z*z/(2*n))/d, h=z*Math.sqrt(p*(1-p)/n+z*z/(4*n*n))/d; return [Math.max(0,m-h),Math.min(1,m+h)]; }
+function bar(row) {
+  const p = row.hits===undefined ? row.rate : row.hits/row.n;
+  // Rounded historical percentages have no exact numerator; do not invent a CI.
+  const interval = row.hits===undefined ? "" : (()=>{const [lo,hi]=wilson(row.hits,row.n);return `<div class="ci" style="left:${lo*100}%;width:${(hi-lo)*100}%" title="95% Wilson interval: ${pct(lo)}–${pct(hi)}"></div>`})();
+  return `<div class="bar-row"><div class="bar-label">${row.name}</div><div class="track"><div class="fill" style="width:${p*100}%;background:${color(row.type)}"></div>${interval}</div><div class="bar-value">${pct(p)}<small>${row.hits===undefined?"reported %":`${row.hits}/${row.n}`}</small></div></div>`;
+}
+function groupRow(row) {
+  const [name,heatHits,heatN,finalHits,finalN]=row;
+  return `<div class="group"><div class="name">${name}</div><div class="paired"><div class="mini-track" title="Heatmap ${heatHits}/${heatN}"><div class="mini-fill" style="width:${100*heatHits/heatN}%;background:var(--vlm)"></div></div><div class="mini-track" title="Final ${finalHits}/${finalN}"><div class="mini-fill" style="width:${100*finalHits/finalN}%;background:var(--learned)"></div></div></div><div class="num">${pct(finalHits/finalN)}<small>${finalHits}/${finalN} final</small></div></div>`;
+}
+function render(split) {
+  const d=data[split], a=d.agreement, vlm=d.methods.find(m=>m.type==="vlm"), human=d.methods.find(m=>m.type==="human"), unet=d.methods.find(m=>m.name==="Point U-Net");
+  for (const [key,id] of [["dev","devButton"],["test","testButton"]]) { $(id).classList.toggle("active",split===key); $(id).setAttribute("aria-pressed",String(split===key)); }
+  $("splitNote").textContent=`${d.maps} readable heatmaps · ${d.n} certain final reviews`;
+  $("kpis").innerHTML=`<div class="kpi vlm"><div class="value">${pct(vlm.hits/vlm.n)}</div><div class="label">Molmo2 exact final count</div><div class="detail">${vlm.hits}/${d.n} · frozen, class named</div></div><div class="kpi human"><div class="value">${pct(human.hits/human.n)}</div><div class="label">Human heatmap count</div><div class="detail">${human.hits}/${d.n} · annotated 20% map</div></div><div class="kpi learned"><div class="value">${pct(unet.hits/unet.n)}</div><div class="label">Point U-Net exact count</div><div class="detail">${unet.hits}/${d.n} · trained on heatmaps</div></div><div class="kpi"><div class="value">+${((vlm.hits-unet.hits)/d.n*100).toFixed(1)}<span style="font-size:1.1rem"> pp</span></div><div class="label">Molmo2 over point U-Net</div><div class="detail">Same final-review IDs</div></div>`;
+  $("comparisonTag").textContent=`${d.label} · n = ${d.n}`;
+  $("comparisonRows").innerHTML=d.methods.map(bar).join("");
+  $("agreementTag").textContent=`${d.label} · ${d.n} certain reviews`;
+  $("agreementGrid").innerHTML=`<div></div><div class="axis-label">VLM correct</div><div class="axis-label">VLM wrong</div><div class="axis-vertical">Human correct</div><div class="cell both"><strong>${a.both}</strong><span>Both correct · ${pct(a.both/d.n)}</span></div><div class="cell human-only"><strong>${a.humanOnly}</strong><span>Human only · ${pct(a.humanOnly/d.n)}</span></div><div class="axis-vertical">Human wrong</div><div class="cell vlm-only"><strong>${a.vlmOnly}</strong><span>VLM only · ${pct(a.vlmOnly/d.n)}</span></div><div class="cell neither"><strong>${a.neither}</strong><span>Neither · ${pct(a.neither/d.n)}</span></div>`;
+  $("agreementNote").textContent=`Counts sum to ${d.n}. “Correct” means exact agreement with the final image's observed count.`;
+  $("agreementText").textContent=split==="dev" ? "Every Molmo2 correct count was also correct in the human heatmap annotation. The largest pool is the 47 images humans read correctly but the VLM missed." : "Molmo2 and the human agree on 75 correct final counts. The VLM adds two correct counts that differ from the human heatmap count; the human gets 12 others right that the VLM misses.";
+  $("gapCallout").textContent=`Human advantage: ${human.hits-vlm.hits} more exact final counts (${((human.hits-vlm.hits)/d.n*100).toFixed(1)} percentage points).`;
+  $("classRows").innerHTML=d.classes.map(groupRow).join("");
+  $("countRows").innerHTML=d.counts.map(groupRow).join("");
+}
+$("historicalRows").innerHTML=data.earlier.map(([family,name,score,note])=>`<tr><td class="muted">${family}</td><td>${name}</td><td class="score">${pct(score)}</td><td class="method-note">${note}</td></tr>`).join("");
+$("devButton").addEventListener("click",()=>render("dev"));
+$("testButton").addEventListener("click",()=>render("test"));
+render("dev");
+</script>
+</body>
+</html>

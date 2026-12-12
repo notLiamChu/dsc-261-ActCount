@@ -1,0 +1,61 @@
+id,image_path,object_class,requested_count,notes
+0007,cell-07/0007.png,cup,6,We counting this as 5?
+0012,cell-12/0012.png,book,3,We counting this as 6?
+0025,cell-25/0025.png,umbrella,4,Should it be 3?
+0047,cell-07/0047.png,cup,6,3 or 5?
+0052,cell-12/0052.png,book,3,????
+0059,cell-19/0059.png,chair,6,Looks like 6 but overlap might make it 3...
+0071,cell-31/0071.png,cat,6,How many?
+0106,cell-26/0106.png,umbrella,5,"Are we coutning as 3, 5, or exclude?"
+0117,cell-37/0117.png,toy car,4,2 or exclude?
+0131,cell-11/0131.png,bottle,6,
+0133,cell-13/0133.png,book,4,
+0134,cell-14/0134.png,book,5,
+0147,cell-27/0147.png,umbrella,6,
+0153,cell-33/0153.png,dog,4,
+0157,cell-37/0157.png,toy car,4,
+0159,cell-39/0159.png,toy car,6,
+0165,cell-05/0165.png,cup,4,
+0178,cell-18/0178.png,chair,5,
+0187,cell-27/0187.png,umbrella,6,
+0189,cell-29/0189.png,cat,4,
+0196,cell-36/0196.png,toy car,3,
+0214,cell-14/0214.png,book,5,
+0220,cell-20/0220.png,backpack,3,
+0227,cell-27/0227.png,umbrella,6,
+0238,cell-38/0238.png,toy car,5,
+0254,cell-14/0254.png,book,5,
+0266,cell-26/0266.png,umbrella,5,
+0271,cell-31/0271.png,cat,6,
+0273,cell-33/0273.png,dog,4,
+0274,cell-34/0274.png,dog,5,
+0278,cell-38/0278.png,toy car,5,
+0287,cell-07/0287.png,cup,6,Is that one on the far right?
+0293,cell-13/0293.png,book,4,
+0309,cell-29/0309.png,cat,4,
+0325,cell-05/0325.png,cup,4,
+0347,cell-27/0347.png,umbrella,6,
+0356,cell-36/0356.png,toy car,3,
+0359,cell-39/0359.png,toy car,6,
+0378,cell-18/0378.png,chair,5,
+0385,cell-25/0385.png,umbrella,4,
+0386,cell-26/0386.png,umbrella,5,
+0391,cell-31/0391.png,cat,6,
+0398,cell-38/0398.png,toy car,5,
+0405,cell-05/0405.png,cup,4,
+0421,cell-21/0421.png,backpack,4,
+0425,cell-25/0425.png,umbrella,4,
+0427,cell-27/0427.png,umbrella,6,
+0460,cell-20/0460.png,backpack,3,
+0477,cell-37/0477.png,toy car,4,
+0504,cell-24/0504.png,umbrella,3,
+0506,cell-26/0506.png,umbrella,5,
+0519,cell-39/0519.png,toy car,6,
+0532,cell-12/0532.png,book,3,
+0538,cell-18/0538.png,chair,5,
+0545,cell-25/0545.png,umbrella,4,
+0567,cell-07/0567.png,cup,6,
+0572,cell-12/0572.png,book,3,
+0588,cell-28/0588.png,cat,3,
+0596,cell-36/0596.png,toy car,3,
+0597,cell-37/0597.png,toy car,4,

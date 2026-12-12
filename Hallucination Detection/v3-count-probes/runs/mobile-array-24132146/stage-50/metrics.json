@@ -1,0 +1,70 @@
+[
+  {
+    "stage": 50,
+    "model": "energy-frozen",
+    "cv": {
+      "n": 432,
+      "correct": 255,
+      "incorrect": 177,
+      "count_mae": 0.674670504199134,
+      "count_exact": 0.5023148148148148,
+      "count_within_one": 0.8425925925925926,
+      "correctness_accuracy": 0.6481481481481481,
+      "correctness_balanced_accuracy": 0.6682618810235958,
+      "correctness_auroc": 0.7351279494848787,
+      "within_cell_auroc": 0.6989247311827957,
+      "within_cell_pairs": 93
+    }
+  },
+  {
+    "stage": 50,
+    "model": "energy-tuned",
+    "cv": {
+      "n": 432,
+      "correct": 255,
+      "incorrect": 177,
+      "count_mae": 0.7179080882558116,
+      "count_exact": 0.5231481481481481,
+      "count_within_one": 0.8518518518518519,
+      "correctness_accuracy": 0.6666666666666666,
+      "correctness_balanced_accuracy": 0.6848122299767365,
+      "correctness_auroc": 0.7624681511022489,
+      "within_cell_auroc": 0.7419354838709677,
+      "within_cell_pairs": 93
+    }
+  },
+  {
+    "stage": 50,
+    "model": "signed3-frozen",
+    "cv": {
+      "n": 432,
+      "correct": 255,
+      "incorrect": 177,
+      "count_mae": 0.6328136220022484,
+      "count_exact": 0.5254629629629629,
+      "count_within_one": 0.8680555555555556,
+      "correctness_accuracy": 0.6527777777777778,
+      "correctness_balanced_accuracy": 0.6704553007643735,
+      "correctness_auroc": 0.7456962445995348,
+      "within_cell_auroc": 0.7311827956989247,
+      "within_cell_pairs": 93
+    }
+  },
+  {
+    "stage": 50,
+    "model": "signed3-tuned",
+    "cv": {
+      "n": 432,
+      "correct": 255,
+      "incorrect": 177,
+      "count_mae": 0.6877514388826158,
+      "count_exact": 0.5046296296296297,
+      "count_within_one": 0.8773148148148148,
+      "correctness_accuracy": 0.6643518518518519,
+      "correctness_balanced_accuracy": 0.6785310734463277,
+      "correctness_auroc": 0.781588567630442,
+      "within_cell_auroc": 0.7096774193548387,
+      "within_cell_pairs": 93
+    }
+  }
+]

@@ -1,0 +1,601 @@
+id,object_class,target_count,split,fold
+0000,apple,3,dev,4
+0001,apple,4,dev,2
+0002,apple,5,dev,0
+0003,apple,6,dev,4
+0004,cup,3,test,
+0005,cup,4,dev,2
+0006,cup,5,dev,3
+0007,cup,6,dev,3
+0008,bottle,3,dev,2
+0009,bottle,4,test,
+0010,bottle,5,dev,2
+0011,bottle,6,dev,1
+0012,book,3,test,
+0013,book,4,test,
+0014,book,5,test,
+0015,book,6,dev,1
+0016,chair,3,test,
+0017,chair,4,dev,0
+0018,chair,5,dev,1
+0019,chair,6,dev,4
+0020,backpack,3,dev,1
+0021,backpack,4,dev,1
+0022,backpack,5,dev,3
+0023,backpack,6,test,
+0024,umbrella,3,dev,3
+0025,umbrella,4,test,
+0026,umbrella,5,test,
+0027,umbrella,6,dev,0
+0028,cat,3,test,
+0029,cat,4,dev,2
+0030,cat,5,dev,0
+0031,cat,6,dev,0
+0032,dog,3,dev,0
+0033,dog,4,test,
+0034,dog,5,dev,4
+0035,dog,6,dev,0
+0036,toy car,3,dev,0
+0037,toy car,4,dev,4
+0038,toy car,5,dev,0
+0039,toy car,6,test,
+0040,apple,3,dev,0
+0041,apple,4,dev,0
+0042,apple,5,dev,0
+0043,apple,6,dev,4
+0044,cup,3,dev,0
+0045,cup,4,dev,4
+0046,cup,5,test,
+0047,cup,6,test,
+0048,bottle,3,dev,1
+0049,bottle,4,dev,1
+0050,bottle,5,dev,2
+0051,bottle,6,dev,0
+0052,book,3,dev,1
+0053,book,4,dev,4
+0054,book,5,dev,4
+0055,book,6,dev,3
+0056,chair,3,dev,3
+0057,chair,4,dev,1
+0058,chair,5,dev,4
+0059,chair,6,test,
+0060,backpack,3,dev,2
+0061,backpack,4,dev,0
+0062,backpack,5,dev,2
+0063,backpack,6,dev,2
+0064,umbrella,3,test,
+0065,umbrella,4,dev,4
+0066,umbrella,5,dev,3
+0067,umbrella,6,dev,0
+0068,cat,3,dev,1
+0069,cat,4,dev,1
+0070,cat,5,dev,1
+0071,cat,6,dev,0
+0072,dog,3,dev,0
+0073,dog,4,dev,0
+0074,dog,5,dev,3
+0075,dog,6,dev,3
+0076,toy car,3,dev,2
+0077,toy car,4,dev,3
+0078,toy car,5,test,
+0079,toy car,6,dev,0
+0080,apple,3,dev,4
+0081,apple,4,test,
+0082,apple,5,dev,4
+0083,apple,6,dev,3
+0084,cup,3,dev,0
+0085,cup,4,dev,2
+0086,cup,5,dev,4
+0087,cup,6,dev,0
+0088,bottle,3,test,
+0089,bottle,4,dev,4
+0090,bottle,5,test,
+0091,bottle,6,dev,2
+0092,book,3,test,
+0093,book,4,dev,3
+0094,book,5,dev,3
+0095,book,6,dev,0
+0096,chair,3,dev,1
+0097,chair,4,dev,0
+0098,chair,5,dev,2
+0099,chair,6,dev,3
+0100,backpack,3,test,
+0101,backpack,4,dev,3
+0102,backpack,5,dev,2
+0103,backpack,6,dev,2
+0104,umbrella,3,dev,3
+0105,umbrella,4,test,
+0106,umbrella,5,dev,4
+0107,umbrella,6,test,
+0108,cat,3,dev,0
+0109,cat,4,dev,3
+0110,cat,5,dev,1
+0111,cat,6,dev,2
+0112,dog,3,dev,2
+0113,dog,4,test,
+0114,dog,5,dev,3
+0115,dog,6,dev,1
+0116,toy car,3,dev,3
+0117,toy car,4,dev,3
+0118,toy car,5,dev,0
+0119,toy car,6,dev,2
+0120,apple,3,dev,1
+0121,apple,4,dev,4
+0122,apple,5,test,
+0123,apple,6,dev,1
+0124,cup,3,dev,3
+0125,cup,4,test,
+0126,cup,5,dev,4
+0127,cup,6,dev,3
+0128,bottle,3,dev,3
+0129,bottle,4,test,
+0130,bottle,5,dev,1
+0131,bottle,6,dev,1
+0132,book,3,dev,3
+0133,book,4,dev,2
+0134,book,5,dev,2
+0135,book,6,dev,0
+0136,chair,3,test,
+0137,chair,4,test,
+0138,chair,5,dev,1
+0139,chair,6,dev,1
+0140,backpack,3,dev,4
+0141,backpack,4,dev,0
+0142,backpack,5,dev,1
+0143,backpack,6,dev,1
+0144,umbrella,3,test,
+0145,umbrella,4,dev,2
+0146,umbrella,5,test,
+0147,umbrella,6,dev,3
+0148,cat,3,dev,2
+0149,cat,4,dev,4
+0150,cat,5,dev,4
+0151,cat,6,dev,3
+0152,dog,3,dev,1
+0153,dog,4,dev,3
+0154,dog,5,dev,0
+0155,dog,6,dev,2
+0156,toy car,3,test,
+0157,toy car,4,dev,1
+0158,toy car,5,dev,0
+0159,toy car,6,test,
+0160,apple,3,dev,2
+0161,apple,4,dev,2
+0162,apple,5,dev,2
+0163,apple,6,dev,0
+0164,cup,3,dev,1
+0165,cup,4,dev,0
+0166,cup,5,dev,2
+0167,cup,6,dev,3
+0168,bottle,3,dev,4
+0169,bottle,4,dev,4
+0170,bottle,5,dev,1
+0171,bottle,6,test,
+0172,book,3,dev,1
+0173,book,4,dev,1
+0174,book,5,dev,1
+0175,book,6,dev,2
+0176,chair,3,dev,0
+0177,chair,4,dev,3
+0178,chair,5,dev,0
+0179,chair,6,dev,0
+0180,backpack,3,dev,4
+0181,backpack,4,dev,4
+0182,backpack,5,dev,4
+0183,backpack,6,dev,3
+0184,umbrella,3,dev,1
+0185,umbrella,4,dev,3
+0186,umbrella,5,dev,2
+0187,umbrella,6,dev,1
+0188,cat,3,test,
+0189,cat,4,test,
+0190,cat,5,dev,3
+0191,cat,6,test,
+0192,dog,3,test,
+0193,dog,4,dev,2
+0194,dog,5,dev,4
+0195,dog,6,dev,3
+0196,toy car,3,dev,2
+0197,toy car,4,dev,0
+0198,toy car,5,dev,4
+0199,toy car,6,dev,0
+0200,apple,3,dev,3
+0201,apple,4,dev,4
+0202,apple,5,dev,2
+0203,apple,6,dev,3
+0204,cup,3,dev,4
+0205,cup,4,test,
+0206,cup,5,dev,3
+0207,cup,6,dev,2
+0208,bottle,3,dev,0
+0209,bottle,4,test,
+0210,bottle,5,dev,3
+0211,bottle,6,test,
+0212,book,3,dev,2
+0213,book,4,test,
+0214,book,5,dev,0
+0215,book,6,test,
+0216,chair,3,dev,0
+0217,chair,4,dev,1
+0218,chair,5,test,
+0219,chair,6,dev,2
+0220,backpack,3,test,
+0221,backpack,4,dev,4
+0222,backpack,5,dev,0
+0223,backpack,6,dev,4
+0224,umbrella,3,test,
+0225,umbrella,4,dev,4
+0226,umbrella,5,dev,3
+0227,umbrella,6,dev,2
+0228,cat,3,dev,2
+0229,cat,4,dev,1
+0230,cat,5,dev,3
+0231,cat,6,test,
+0232,dog,3,dev,4
+0233,dog,4,dev,4
+0234,dog,5,dev,2
+0235,dog,6,dev,4
+0236,toy car,3,dev,1
+0237,toy car,4,dev,0
+0238,toy car,5,dev,4
+0239,toy car,6,dev,0
+0240,apple,3,dev,0
+0241,apple,4,dev,3
+0242,apple,5,dev,3
+0243,apple,6,test,
+0244,cup,3,dev,4
+0245,cup,4,test,
+0246,cup,5,test,
+0247,cup,6,test,
+0248,bottle,3,test,
+0249,bottle,4,dev,2
+0250,bottle,5,test,
+0251,bottle,6,dev,3
+0252,book,3,dev,4
+0253,book,4,dev,0
+0254,book,5,test,
+0255,book,6,dev,2
+0256,chair,3,dev,1
+0257,chair,4,dev,2
+0258,chair,5,dev,0
+0259,chair,6,dev,4
+0260,backpack,3,dev,2
+0261,backpack,4,dev,2
+0262,backpack,5,dev,0
+0263,backpack,6,dev,1
+0264,umbrella,3,dev,1
+0265,umbrella,4,test,
+0266,umbrella,5,dev,1
+0267,umbrella,6,dev,3
+0268,cat,3,dev,4
+0269,cat,4,dev,2
+0270,cat,5,dev,0
+0271,cat,6,dev,1
+0272,dog,3,test,
+0273,dog,4,dev,3
+0274,dog,5,dev,0
+0275,dog,6,test,
+0276,toy car,3,dev,3
+0277,toy car,4,dev,1
+0278,toy car,5,dev,3
+0279,toy car,6,dev,1
+0280,apple,3,test,
+0281,apple,4,dev,1
+0282,apple,5,test,
+0283,apple,6,dev,3
+0284,cup,3,dev,2
+0285,cup,4,dev,3
+0286,cup,5,dev,0
+0287,cup,6,dev,1
+0288,bottle,3,dev,3
+0289,bottle,4,dev,2
+0290,bottle,5,dev,0
+0291,bottle,6,dev,1
+0292,book,3,test,
+0293,book,4,dev,0
+0294,book,5,dev,1
+0295,book,6,test,
+0296,chair,3,dev,3
+0297,chair,4,dev,2
+0298,chair,5,dev,4
+0299,chair,6,dev,3
+0300,backpack,3,dev,1
+0301,backpack,4,test,
+0302,backpack,5,dev,1
+0303,backpack,6,dev,2
+0304,umbrella,3,dev,1
+0305,umbrella,4,dev,3
+0306,umbrella,5,dev,0
+0307,umbrella,6,dev,2
+0308,cat,3,dev,1
+0309,cat,4,dev,3
+0310,cat,5,dev,2
+0311,cat,6,dev,0
+0312,dog,3,dev,3
+0313,dog,4,dev,4
+0314,dog,5,test,
+0315,dog,6,dev,0
+0316,toy car,3,test,
+0317,toy car,4,dev,4
+0318,toy car,5,test,
+0319,toy car,6,test,
+0320,apple,3,test,
+0321,apple,4,dev,2
+0322,apple,5,test,
+0323,apple,6,test,
+0324,cup,3,dev,4
+0325,cup,4,dev,3
+0326,cup,5,test,
+0327,cup,6,test,
+0328,bottle,3,dev,4
+0329,bottle,4,dev,1
+0330,bottle,5,dev,4
+0331,bottle,6,dev,0
+0332,book,3,dev,3
+0333,book,4,test,
+0334,book,5,dev,2
+0335,book,6,dev,2
+0336,chair,3,dev,0
+0337,chair,4,dev,1
+0338,chair,5,dev,3
+0339,chair,6,dev,0
+0340,backpack,3,test,
+0341,backpack,4,test,
+0342,backpack,5,dev,2
+0343,backpack,6,test,
+0344,umbrella,3,dev,4
+0345,umbrella,4,dev,1
+0346,umbrella,5,dev,1
+0347,umbrella,6,test,
+0348,cat,3,dev,1
+0349,cat,4,dev,0
+0350,cat,5,dev,3
+0351,cat,6,dev,1
+0352,dog,3,dev,1
+0353,dog,4,dev,1
+0354,dog,5,dev,0
+0355,dog,6,dev,2
+0356,toy car,3,dev,4
+0357,toy car,4,test,
+0358,toy car,5,dev,4
+0359,toy car,6,dev,4
+0360,apple,3,dev,0
+0361,apple,4,test,
+0362,apple,5,dev,3
+0363,apple,6,dev,1
+0364,cup,3,dev,1
+0365,cup,4,dev,1
+0366,cup,5,dev,0
+0367,cup,6,dev,0
+0368,bottle,3,dev,1
+0369,bottle,4,dev,0
+0370,bottle,5,test,
+0371,bottle,6,test,
+0372,book,3,dev,0
+0373,book,4,dev,3
+0374,book,5,test,
+0375,book,6,test,
+0376,chair,3,dev,2
+0377,chair,4,dev,3
+0378,chair,5,dev,3
+0379,chair,6,test,
+0380,backpack,3,dev,0
+0381,backpack,4,dev,3
+0382,backpack,5,test,
+0383,backpack,6,dev,0
+0384,umbrella,3,dev,2
+0385,umbrella,4,dev,2
+0386,umbrella,5,dev,4
+0387,umbrella,6,dev,1
+0388,cat,3,dev,3
+0389,cat,4,test,
+0390,cat,5,test,
+0391,cat,6,dev,4
+0392,dog,3,test,
+0393,dog,4,dev,0
+0394,dog,5,test,
+0395,dog,6,dev,1
+0396,toy car,3,dev,4
+0397,toy car,4,dev,2
+0398,toy car,5,test,
+0399,toy car,6,dev,4
+0400,apple,3,dev,1
+0401,apple,4,dev,0
+0402,apple,5,dev,3
+0403,apple,6,dev,4
+0404,cup,3,test,
+0405,cup,4,dev,4
+0406,cup,5,dev,2
+0407,cup,6,dev,4
+0408,bottle,3,dev,0
+0409,bottle,4,dev,3
+0410,bottle,5,dev,0
+0411,bottle,6,dev,3
+0412,book,3,dev,3
+0413,book,4,dev,2
+0414,book,5,dev,1
+0415,book,6,dev,4
+0416,chair,3,test,
+0417,chair,4,test,
+0418,chair,5,dev,3
+0419,chair,6,dev,4
+0420,backpack,3,dev,0
+0421,backpack,4,dev,1
+0422,backpack,5,dev,3
+0423,backpack,6,dev,0
+0424,umbrella,3,dev,2
+0425,umbrella,4,dev,0
+0426,umbrella,5,dev,4
+0427,umbrella,6,dev,0
+0428,cat,3,dev,2
+0429,cat,4,dev,3
+0430,cat,5,test,
+0431,cat,6,dev,2
+0432,dog,3,dev,4
+0433,dog,4,dev,2
+0434,dog,5,dev,2
+0435,dog,6,test,
+0436,toy car,3,dev,0
+0437,toy car,4,dev,4
+0438,toy car,5,dev,1
+0439,toy car,6,dev,2
+0440,apple,3,dev,3
+0441,apple,4,dev,3
+0442,apple,5,dev,2
+0443,apple,6,dev,0
+0444,cup,3,dev,0
+0445,cup,4,dev,1
+0446,cup,5,dev,2
+0447,cup,6,dev,2
+0448,bottle,3,dev,3
+0449,bottle,4,dev,3
+0450,bottle,5,dev,4
+0451,bottle,6,dev,4
+0452,book,3,dev,4
+0453,book,4,dev,4
+0454,book,5,dev,0
+0455,book,6,dev,1
+0456,chair,3,dev,4
+0457,chair,4,dev,2
+0458,chair,5,test,
+0459,chair,6,dev,3
+0460,backpack,3,dev,3
+0461,backpack,4,test,
+0462,backpack,5,test,
+0463,backpack,6,dev,4
+0464,umbrella,3,dev,4
+0465,umbrella,4,dev,0
+0466,umbrella,5,dev,3
+0467,umbrella,6,dev,4
+0468,cat,3,dev,4
+0469,cat,4,dev,4
+0470,cat,5,dev,4
+0471,cat,6,test,
+0472,dog,3,dev,3
+0473,dog,4,test,
+0474,dog,5,test,
+0475,dog,6,dev,4
+0476,toy car,3,dev,2
+0477,toy car,4,dev,3
+0478,toy car,5,dev,1
+0479,toy car,6,dev,1
+0480,apple,3,dev,2
+0481,apple,4,test,
+0482,apple,5,dev,1
+0483,apple,6,test,
+0484,cup,3,test,
+0485,cup,4,dev,0
+0486,cup,5,dev,1
+0487,cup,6,dev,1
+0488,bottle,3,test,
+0489,bottle,4,dev,4
+0490,bottle,5,dev,0
+0491,bottle,6,dev,4
+0492,book,3,dev,0
+0493,book,4,dev,1
+0494,book,5,dev,4
+0495,book,6,dev,1
+0496,chair,3,dev,4
+0497,chair,4,dev,4
+0498,chair,5,dev,2
+0499,chair,6,test,
+0500,backpack,3,dev,3
+0501,backpack,4,dev,2
+0502,backpack,5,dev,4
+0503,backpack,6,dev,3
+0504,umbrella,3,dev,2
+0505,umbrella,4,dev,3
+0506,umbrella,5,test,
+0507,umbrella,6,dev,4
+0508,cat,3,test,
+0509,cat,4,test,
+0510,cat,5,dev,2
+0511,cat,6,dev,4
+0512,dog,3,dev,2
+0513,dog,4,dev,1
+0514,dog,5,dev,1
+0515,dog,6,test,
+0516,toy car,3,dev,3
+0517,toy car,4,test,
+0518,toy car,5,dev,3
+0519,toy car,6,dev,3
+0520,apple,3,test,
+0521,apple,4,dev,1
+0522,apple,5,dev,1
+0523,apple,6,dev,2
+0524,cup,3,dev,2
+0525,cup,4,dev,1
+0526,cup,5,dev,1
+0527,cup,6,dev,4
+0528,bottle,3,dev,2
+0529,bottle,4,dev,3
+0530,bottle,5,dev,4
+0531,bottle,6,dev,0
+0532,book,3,dev,2
+0533,book,4,dev,0
+0534,book,5,dev,0
+0535,book,6,dev,3
+0536,chair,3,dev,2
+0537,chair,4,test,
+0538,chair,5,dev,2
+0539,chair,6,dev,1
+0540,backpack,3,dev,0
+0541,backpack,4,dev,0
+0542,backpack,5,dev,1
+0543,backpack,6,dev,3
+0544,umbrella,3,dev,0
+0545,umbrella,4,dev,1
+0546,umbrella,5,dev,2
+0547,umbrella,6,test,
+0548,cat,3,dev,3
+0549,cat,4,dev,0
+0550,cat,5,test,
+0551,cat,6,dev,3
+0552,dog,3,dev,3
+0553,dog,4,dev,4
+0554,dog,5,dev,1
+0555,dog,6,dev,2
+0556,toy car,3,test,
+0557,toy car,4,dev,2
+0558,toy car,5,dev,2
+0559,toy car,6,dev,3
+0560,apple,3,dev,1
+0561,apple,4,dev,1
+0562,apple,5,dev,4
+0563,apple,6,dev,2
+0564,cup,3,dev,3
+0565,cup,4,dev,0
+0566,cup,5,dev,1
+0567,cup,6,dev,2
+0568,bottle,3,dev,2
+0569,bottle,4,dev,0
+0570,bottle,5,dev,3
+0571,bottle,6,dev,2
+0572,book,3,dev,4
+0573,book,4,dev,4
+0574,book,5,dev,3
+0575,book,6,dev,4
+0576,chair,3,dev,1
+0577,chair,4,dev,4
+0578,chair,5,test,
+0579,chair,6,dev,2
+0580,backpack,3,dev,4
+0581,backpack,4,dev,1
+0582,backpack,5,test,
+0583,backpack,6,test,
+0584,umbrella,3,dev,0
+0585,umbrella,4,dev,2
+0586,umbrella,5,dev,0
+0587,umbrella,6,dev,4
+0588,cat,3,dev,0
+0589,cat,4,dev,2
+0590,cat,5,dev,4
+0591,cat,6,dev,4
+0592,dog,3,dev,4
+0593,dog,4,dev,0
+0594,dog,5,dev,1
+0595,dog,6,dev,1
+0596,toy car,3,dev,1
+0597,toy car,4,test,
+0598,toy car,5,dev,2
+0599,toy car,6,dev,1

@@ -1,0 +1,23 @@
+{
+  "data_root": "/work/hdd/bbjr/lchu4/sd35-numeracy-v3",
+  "reviews": "/u/lchu4/sd35-v3-correctness/sd35-v3-reviews.json",
+  "splits": "/u/lchu4/sd35-v3-correctness/splits.csv",
+  "output_dir": "/u/lchu4/sd35-v3-correctness/runs/correctness-array-24123622/stage-50",
+  "stage": 50,
+  "pca_channels": 48,
+  "pca_pixels_per_image": 128,
+  "epochs": 24,
+  "batch_size": 16,
+  "seed": 42,
+  "device": "cuda",
+  "validate_only": false,
+  "device_resolved": "cuda",
+  "models": [
+    "prompt-hist",
+    "prompt-mlp",
+    "energy+prompt",
+    "signed48+prompt"
+  ],
+  "development_examples": 432,
+  "test_used": false
+}

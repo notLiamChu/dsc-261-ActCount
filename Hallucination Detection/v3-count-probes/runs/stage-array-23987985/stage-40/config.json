@@ -1,0 +1,26 @@
+{
+  "data_root": "/work/hdd/bbjr/lchu4/sd35-numeracy-v3",
+  "reviews": "/u/lchu4/sd35-v3-count-probes/sd35-v3-reviews.json",
+  "splits": "/u/lchu4/sd35-v3-count-probes/splits.csv",
+  "output_dir": "/u/lchu4/sd35-v3-count-probes/runs/stage-array-23987985/stage-40",
+  "stage": 40,
+  "models": [
+    "target",
+    "prompt",
+    "linear",
+    "cnn",
+    "conv-rfm-lite"
+  ],
+  "pca_channels": 48,
+  "pca_pixels_per_image": 12,
+  "epochs": 16,
+  "batch_size": 16,
+  "rfm_width": 256,
+  "seed": 42,
+  "device": "cuda",
+  "validate_only": false,
+  "device_resolved": "cuda",
+  "dev_count": 432,
+  "test_count": 108,
+  "uncertain_excluded": 60
+}

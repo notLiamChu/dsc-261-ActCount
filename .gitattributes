@@ -1,7 +1,7 @@
-*.py text eol=lf
-*.sbatch text eol=lf
-*.md text eol=lf
-*.html text eol=lf
-*.txt text eol=lf
-*.json text eol=lf
-*.ps1 text eol=lf
+# Preserve imported source and artifact bytes for the SHA-256 provenance record.
+* -text
+*.png binary
+*.pdf binary
+*.npz binary
+*.npy binary
+*.safetensors binary

@@ -1,0 +1,55 @@
+{
+  "task": 4,
+  "train": 343,
+  "evaluate": 75,
+  "metrics": [
+    {
+      "model": "direct-cnn",
+      "n_heatmap": 75,
+      "heatmap_mae": 1.0126941839853922,
+      "heatmap_exact": 0.3466666666666667,
+      "n_final": 68,
+      "final_mae": 1.0170871194671183,
+      "final_exact": 0.35294117647058826,
+      "correctness_auc": 0.6604651162790698,
+      "within_cell_auc": 0.6470588235294118,
+      "within_cell_pairs": 17
+    },
+    {
+      "model": "point-unet",
+      "n_heatmap": 75,
+      "heatmap_mae": 0.8298963197072347,
+      "heatmap_exact": 0.36,
+      "n_final": 68,
+      "final_mae": 0.8068657236940721,
+      "final_exact": 0.38235294117647056,
+      "correctness_auc": 0.4474418604651163,
+      "within_cell_auc": 0.7058823529411765,
+      "within_cell_pairs": 17
+    },
+    {
+      "model": "human-heatmap",
+      "n_heatmap": 75,
+      "heatmap_mae": 0.0,
+      "heatmap_exact": 1.0,
+      "n_final": 68,
+      "final_mae": 0.029411764705882353,
+      "final_exact": 0.9705882352941176,
+      "correctness_auc": 0.98,
+      "within_cell_auc": 0.9705882352941176,
+      "within_cell_pairs": 17
+    },
+    {
+      "model": "target-only",
+      "n_heatmap": 75,
+      "heatmap_mae": 0.48,
+      "heatmap_exact": 0.6133333333333333,
+      "n_final": 68,
+      "final_mae": 0.4264705882352941,
+      "final_exact": 0.6323529411764706,
+      "correctness_auc": 0.5,
+      "within_cell_auc": 0.5,
+      "within_cell_pairs": 17
+    }
+  ]
+}

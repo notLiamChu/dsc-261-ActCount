@@ -1,0 +1,3245 @@
+{
+  "schema": "sd35-block20-pca48-blind-v1",
+  "annotations": [
+    {
+      "id": "0000",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0001",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0002",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0040",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0043",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0080",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0082",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0083",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0120",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0121",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0122",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0123",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0161",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 2,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0162",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0200",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0202",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0203",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0240",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0243",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0280",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0282",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0320",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0321",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0322",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0361",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0363",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0400",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0401",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0402",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0403",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0440",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0442",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0443",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0481",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0482",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0483",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0520",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0522",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0560",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0561",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0562",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0563",
+      "stage": 20,
+      "object_class": "apple",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0020",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0021",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0022",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0060",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0061",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0062",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0063",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0100",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0101",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0103",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0140",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0141",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0142",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0180",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0181",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0182",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0183",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0221",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0222",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0223",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0261",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0262",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0263",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0303",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0341",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0342",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0343",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0380",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0381",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0382",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0383",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0422",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0423",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0462",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0501",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0502",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0503",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0543",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0580",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0582",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0583",
+      "stage": 20,
+      "object_class": "backpack",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0008",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0009",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0010",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0011",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0048",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0051",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0088",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 1,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0089",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0090",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0091",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0128",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0129",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0130",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0168",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0169",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0171",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0208",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0209",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0210",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0211",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0248",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0249",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0251",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0288",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0289",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0290",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0328",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0330",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0368",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0369",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0370",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0408",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0409",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0410",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0448",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0450",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0451",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0488",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0489",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0490",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0491",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0529",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0531",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0569",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0570",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0571",
+      "stage": 20,
+      "object_class": "bottle",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0028",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0029",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0030",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0068",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0070",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0108",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 2,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0109",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0148",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0149",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0150",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0151",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0188",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0190",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0228",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0229",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0230",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0231",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0268",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0271",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0311",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0348",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 2,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0349",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0350",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0388",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0391",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0428",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0429",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0430",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0431",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0468",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0470",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0471",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0508",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0509",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0548",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 2,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0549",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0550",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0551",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0589",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0590",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0591",
+      "stage": 20,
+      "object_class": "cat",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0016",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0017",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 2,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0018",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0019",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0056",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0058",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0096",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0097",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0098",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0136",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0137",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0138",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0139",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0176",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0177",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0179",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0216",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0217",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0218",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0256",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0257",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0258",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0296",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0297",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0336",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0337",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0338",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0376",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0377",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0379",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0416",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0417",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0456",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0457",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0458",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0459",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0496",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0497",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0536",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0537",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0538",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0539",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0576",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0577",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0578",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0579",
+      "stage": 20,
+      "object_class": "chair",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0004",
+      "stage": 20,
+      "object_class": "cup",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0005",
+      "stage": 20,
+      "object_class": "cup",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0006",
+      "stage": 20,
+      "object_class": "cup",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0045",
+      "stage": 20,
+      "object_class": "cup",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0047",
+      "stage": 20,
+      "object_class": "cup",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0086",
+      "stage": 20,
+      "object_class": "cup",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0087",
+      "stage": 20,
+      "object_class": "cup",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0205",
+      "stage": 20,
+      "object_class": "cup",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0247",
+      "stage": 20,
+      "object_class": "cup",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0286",
+      "stage": 20,
+      "object_class": "cup",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0324",
+      "stage": 20,
+      "object_class": "cup",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0366",
+      "stage": 20,
+      "object_class": "cup",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0367",
+      "stage": 20,
+      "object_class": "cup",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0406",
+      "stage": 20,
+      "object_class": "cup",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0407",
+      "stage": 20,
+      "object_class": "cup",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0445",
+      "stage": 20,
+      "object_class": "cup",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0446",
+      "stage": 20,
+      "object_class": "cup",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0525",
+      "stage": 20,
+      "object_class": "cup",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0566",
+      "stage": 20,
+      "object_class": "cup",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0032",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 2,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0033",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0034",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0035",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0072",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0112",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0113",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0114",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0115",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0152",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0155",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0192",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0193",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0232",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0233",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0234",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0235",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0272",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0273",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0274",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0275",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0314",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0315",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0352",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0353",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0354",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0355",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0392",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0393",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0394",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0395",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0432",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0433",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0434",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0435",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0472",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0473",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0474",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0513",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0514",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0515",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0552",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0553",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0555",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0592",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0593",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0594",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0595",
+      "stage": 20,
+      "object_class": "dog",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0036",
+      "stage": 20,
+      "object_class": "toy car",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0037",
+      "stage": 20,
+      "object_class": "toy car",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0038",
+      "stage": 20,
+      "object_class": "toy car",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0039",
+      "stage": 20,
+      "object_class": "toy car",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0077",
+      "stage": 20,
+      "object_class": "toy car",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0078",
+      "stage": 20,
+      "object_class": "toy car",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0079",
+      "stage": 20,
+      "object_class": "toy car",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0116",
+      "stage": 20,
+      "object_class": "toy car",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0117",
+      "stage": 20,
+      "object_class": "toy car",
+      "apparent_count": 2,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0118",
+      "stage": 20,
+      "object_class": "toy car",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0119",
+      "stage": 20,
+      "object_class": "toy car",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0157",
+      "stage": 20,
+      "object_class": "toy car",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0158",
+      "stage": 20,
+      "object_class": "toy car",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0197",
+      "stage": 20,
+      "object_class": "toy car",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0198",
+      "stage": 20,
+      "object_class": "toy car",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0237",
+      "stage": 20,
+      "object_class": "toy car",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0277",
+      "stage": 20,
+      "object_class": "toy car",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0279",
+      "stage": 20,
+      "object_class": "toy car",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0316",
+      "stage": 20,
+      "object_class": "toy car",
+      "apparent_count": 2,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0318",
+      "stage": 20,
+      "object_class": "toy car",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0357",
+      "stage": 20,
+      "object_class": "toy car",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0396",
+      "stage": 20,
+      "object_class": "toy car",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0398",
+      "stage": 20,
+      "object_class": "toy car",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0437",
+      "stage": 20,
+      "object_class": "toy car",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0438",
+      "stage": 20,
+      "object_class": "toy car",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0439",
+      "stage": 20,
+      "object_class": "toy car",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0476",
+      "stage": 20,
+      "object_class": "toy car",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0477",
+      "stage": 20,
+      "object_class": "toy car",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0479",
+      "stage": 20,
+      "object_class": "toy car",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0516",
+      "stage": 20,
+      "object_class": "toy car",
+      "apparent_count": 2,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0517",
+      "stage": 20,
+      "object_class": "toy car",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0518",
+      "stage": 20,
+      "object_class": "toy car",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0559",
+      "stage": 20,
+      "object_class": "toy car",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0599",
+      "stage": 20,
+      "object_class": "toy car",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0024",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0027",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0064",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0065",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0067",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0105",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0144",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0145",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0146",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0147",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0186",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0187",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0227",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0264",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0265",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0266",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0267",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0304",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0305",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0306",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0307",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0344",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0345",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0346",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0384",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0385",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 2,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0386",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0387",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0424",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0425",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0426",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0464",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0465",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 2,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0466",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0467",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0505",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0506",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0507",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0544",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 3,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0547",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0585",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 4,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0586",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 5,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    },
+    {
+      "id": "0587",
+      "stage": 20,
+      "object_class": "umbrella",
+      "apparent_count": 6,
+      "confidence": "high",
+      "points": [],
+      "uncountable": false
+    }
+  ]
+}

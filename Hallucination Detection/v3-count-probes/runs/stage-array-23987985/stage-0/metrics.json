@@ -1,0 +1,152 @@
+[
+  {
+    "stage": 0,
+    "model": "target",
+    "cv": {
+      "n": 432,
+      "correct": 255,
+      "incorrect": 177,
+      "count_mae": 0.5763888888888888,
+      "count_exact": 0.5902777777777778,
+      "count_within_one": 0.8634259259259259,
+      "correctness_accuracy": 0.5902777777777778,
+      "correctness_balanced_accuracy": 0.5,
+      "correctness_auroc": 0.5,
+      "within_cell_auroc": 0.5,
+      "within_cell_pairs": 724
+    },
+    "test": {
+      "n": 108,
+      "correct": 55,
+      "incorrect": 53,
+      "count_mae": 0.6203703703703703,
+      "count_exact": 0.5092592592592593,
+      "count_within_one": 0.8888888888888888,
+      "correctness_accuracy": 0.5092592592592593,
+      "correctness_balanced_accuracy": 0.5,
+      "correctness_auroc": 0.5,
+      "within_cell_auroc": 0.5,
+      "within_cell_pairs": 22
+    }
+  },
+  {
+    "stage": 0,
+    "model": "prompt",
+    "cv": {
+      "n": 432,
+      "correct": 255,
+      "incorrect": 177,
+      "count_mae": 0.6053038653733096,
+      "count_exact": 0.5740740740740741,
+      "count_within_one": 0.8935185185185185,
+      "correctness_accuracy": 0.6805555555555556,
+      "correctness_balanced_accuracy": 0.6637421070122964,
+      "correctness_auroc": 0.7357372327462058,
+      "within_cell_auroc": 0.30455801104972374,
+      "within_cell_pairs": 724
+    },
+    "test": {
+      "n": 108,
+      "correct": 55,
+      "incorrect": 53,
+      "count_mae": 0.49747474747474735,
+      "count_exact": 0.6388888888888888,
+      "count_within_one": 0.9074074074074074,
+      "correctness_accuracy": 0.7222222222222222,
+      "correctness_balanced_accuracy": 0.7197255574614065,
+      "correctness_auroc": 0.8123499142367067,
+      "within_cell_auroc": 0.5,
+      "within_cell_pairs": 22
+    }
+  },
+  {
+    "stage": 0,
+    "model": "linear",
+    "cv": {
+      "n": 432,
+      "correct": 255,
+      "incorrect": 177,
+      "count_mae": 0.63059446969311,
+      "count_exact": 0.5486111111111112,
+      "count_within_one": 0.9074074074074074,
+      "correctness_accuracy": 0.6412037037037037,
+      "correctness_balanced_accuracy": 0.6200398803589233,
+      "correctness_auroc": 0.6664229533621359,
+      "within_cell_auroc": 0.5041436464088398,
+      "within_cell_pairs": 724
+    },
+    "test": {
+      "n": 108,
+      "correct": 55,
+      "incorrect": 53,
+      "count_mae": 0.5588514502677653,
+      "count_exact": 0.5648148148148148,
+      "count_within_one": 0.9166666666666666,
+      "correctness_accuracy": 0.6666666666666666,
+      "correctness_balanced_accuracy": 0.6638078902229846,
+      "correctness_auroc": 0.7190394511149228,
+      "within_cell_auroc": 0.6818181818181818,
+      "within_cell_pairs": 22
+    }
+  },
+  {
+    "stage": 0,
+    "model": "cnn",
+    "cv": {
+      "n": 432,
+      "correct": 255,
+      "incorrect": 177,
+      "count_mae": 0.6182021439955052,
+      "count_exact": 0.5671296296296297,
+      "count_within_one": 0.9166666666666666,
+      "correctness_accuracy": 0.6550925925925926,
+      "correctness_balanced_accuracy": 0.6335327351279495,
+      "correctness_auroc": 0.6897086518223109,
+      "within_cell_auroc": 0.5069060773480663,
+      "within_cell_pairs": 724
+    },
+    "test": {
+      "n": 108,
+      "correct": 55,
+      "incorrect": 53,
+      "count_mae": 0.592146600941541,
+      "count_exact": 0.5555555555555556,
+      "count_within_one": 0.9074074074074074,
+      "correctness_accuracy": 0.5925925925925926,
+      "correctness_balanced_accuracy": 0.5876500857632933,
+      "correctness_auroc": 0.7036020583190394,
+      "within_cell_auroc": 0.5909090909090909,
+      "within_cell_pairs": 22
+    }
+  },
+  {
+    "stage": 0,
+    "model": "conv-rfm-lite",
+    "cv": {
+      "n": 432,
+      "correct": 255,
+      "incorrect": 177,
+      "count_mae": 0.71845794301825,
+      "count_exact": 0.48148148148148145,
+      "count_within_one": 0.9004629629629629,
+      "correctness_accuracy": 0.6296296296296297,
+      "correctness_balanced_accuracy": 0.6266533732136923,
+      "correctness_auroc": 0.6387504154204054,
+      "within_cell_auroc": 0.5359116022099447,
+      "within_cell_pairs": 724
+    },
+    "test": {
+      "n": 108,
+      "correct": 55,
+      "incorrect": 53,
+      "count_mae": 0.5974492027113835,
+      "count_exact": 0.5370370370370371,
+      "count_within_one": 0.9166666666666666,
+      "correctness_accuracy": 0.6481481481481481,
+      "correctness_balanced_accuracy": 0.6473413379073756,
+      "correctness_auroc": 0.6871355060034305,
+      "within_cell_auroc": 0.5909090909090909,
+      "within_cell_pairs": 22
+    }
+  }
+]

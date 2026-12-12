@@ -2,17 +2,39 @@ __pycache__/
 *.py[cod]
 .venv*/
 .pytest_cache/
-prompts/numeracy_smoke_v3.csv
-cell-*/
-runs/
-output/
-*.safetensors
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.pem
+*.key
+
+# New compute outputs. The supplied historical runs are explicitly tracked.
+**/runs/
+**/weights/
+*.out
+*.err
+
+# External generation packets, model weights, and extracted feature arrays.
 *.tar.gz
 *.tgz
 *.zip
-/block20-cell*.html
-/block20-cell*.pca48.json
-sd35-v3-*.out
-sd35-v3-*.err
-sd35-b20-view-*.out
-sd35-b20-view-*.err
+*.npy
+*.pth
+*.pt
+/Data Generation/smoke-v3/cell-*/
+/Data Generation/smoke-v3/output/
+/Data Generation/smoke-v3/prompts/
+/Data Generation/smoke-v3/.venv-sd35/
+/Shares/v3-annotation/images/
+/Shares/v3-annotation/dist/
+/cnn_sam_repro/data/images/
+/cnn_sam_repro/data/feat/
+/cnn_sam_repro/data/sam3-rerun/
+/cnn_sam_repro/out-rerun/
+/cnn_sam_repro/out-check/
+
+# Keep the supplied small frozen PCA bases; ignore newly generated packets.
+/Data Generation/smoke-v3/*.safetensors
+/Data Generation/smoke-v3/block20-cell*.html
+/Data Generation/smoke-v3/block20-cell*.pca48.json

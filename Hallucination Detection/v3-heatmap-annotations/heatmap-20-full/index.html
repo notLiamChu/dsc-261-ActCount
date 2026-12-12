@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Blinded Block 20 heatmap annotations</title>
+  <style>
+    :root { color-scheme: dark; font: 15px/1.45 system-ui,sans-serif; background:#101724; color:#e9eff7 }
+    * { box-sizing:border-box } body { margin:0 } header { padding:14px 22px; background:#1c2a3e; border-bottom:1px solid #3a4a61 }
+    h1 { margin:0;font-size:21px } header p { margin:4px 0;color:#bbcede }
+    main { max-width:1050px;margin:auto;padding:22px;display:grid;grid-template-columns:minmax(300px,550px) minmax(240px,1fr);gap:24px }
+    .map { background:#182538;border:1px solid #40546f;border-radius:10px;padding:12px }
+    canvas { width:100%;height:auto;display:block;aspect-ratio:1;background:#0d1522;cursor:crosshair;touch-action:none }
+    .panel { background:#1b2a3e;border:1px solid #40546f;border-radius:10px;padding:17px;align-self:start }
+    .meta { font-size:18px;margin-bottom:12px } .muted { color:#b7c8da;font-size:13px }
+    button,select,input { font:inherit;color:#edf4fc;background:#30435d;border:1px solid #5b7694;border-radius:6px;padding:8px 10px }
+    button { cursor:pointer } input { width:130px } .jump { display:flex;gap:6px }
+    button:hover { background:#405b7a } button.selected { background:#166c75;border-color:#64d9d5 }
+    .counts,.nav,.actions { display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 } .counts button { min-width:40px }
+    label { display:block;margin:13px 0 5px } select { width:100% } .nav button { flex:1 }
+    #status { min-height:21px;color:#97ddca } #progress { font-weight:600 }
+    @media(max-width:760px){ main { display:block;padding:12px }.panel { margin-top:12px } }
+  </style>
+  <script src="manifest.js"></script>
+</head>
+<body>
+  <header><h1>Block 20: what can you count?</h1><p>PCs 1–48 cumulative energy · one stage at a time · final image and requested count hidden</p></header>
+  <main>
+    <div class="map"><canvas id="map" width="480" height="480" aria-label="Block 20 PCA energy heatmap"></canvas>
+      <p class="muted">Click the center of each apparent object if you can locate it. Right-click or Shift-click a point to remove it. Points are optional.</p></div>
+    <section class="panel">
+      <div class="meta" id="cardMeta"></div><div id="progress"></div>
+      <label for="stageFilter">Show cards</label>
+      <select id="stageFilter"><option value="all">All stages</option><option value="attention">Needs attention</option></select>
+      <label for="sampleJump">Jump to sample ID (not card number)</label>
+      <div class="jump"><input id="sampleJump" type="text" inputmode="numeric" maxlength="4" placeholder="e.g. 0163"><button id="jumpButton" type="button">Go</button></div>
+      <p id="attentionNote" class="muted"></p><button id="markReviewed" type="button" hidden>Mark review checked</button>
+      <p>How many <strong id="objectName"></strong> can you distinguish in this heatmap?</p>
+      <div class="counts" id="counts"></div>
+      <label for="confidence">Confidence</label>
+      <select id="confidence"><option value="unsure">Unsure</option><option value="low">Low</option><option value="medium">Medium</option><option value="high">High</option></select>
+      <div class="actions"><button id="uncertain" type="button">Mark uncountable</button><button id="clearPoints" type="button">Clear points</button><button id="clearCard" type="button">Clear card</button></div>
+      <p class="muted">Record what the heatmap shows, even if it seems inconsistent with the prompt. “Uncountable” is appropriate when no reliable count is visible.</p>
+      <div class="nav"><button id="previous" type="button">Previous</button><button id="next" type="button">Next</button></div>
+      <div class="actions"><button id="export" type="button">Export annotations JSON</button><button id="import" type="button">Import JSON</button><input id="importFile" type="file" accept=".json,application/json" hidden></div>
+      <p class="muted">Your work saves in this browser. Export a backup when you finish. Arrow keys navigate; number keys 0–9 set the count.</p><p id="status" role="status"></p>
+    </section>
+  </main>
+  <script>
+  'use strict';
+  const manifest = window.HEATMAP_ANNOTATION_MANIFEST;
+  if (!manifest || !Array.isArray(manifest.cards)) throw new Error('Missing manifest.js');
+  const cards = manifest.cards, $ = id => document.getElementById(id);
+  const storageKey = manifest.storage_key || 'sd35-block20-pca48-blind-v1';
+  let reviews = {...(manifest.default_annotations || {})};
+  try { reviews = {...reviews,...(JSON.parse(localStorage.getItem(storageKey) || '{}') || {})}; } catch (_) { /* keep embedded annotations */ }
+  const manualAttention = new Set(manifest.attention_ids || []);
+  let reviewedAttention = new Set();
+  try { reviewedAttention = new Set(JSON.parse(localStorage.getItem(storageKey+'-reviewed') || '[]')); } catch (_) { /* keep review queue */ }
+  let index = 0, image = new Image();
+  const canvas = $('map'), context = canvas.getContext('2d');
+  const key = c => `${c.id}:${c.stage}`;
+  const entry = c => reviews[key(c)] || {apparent_count:null,confidence:'unsure',points:[],uncountable:false};
+  const stages=[...new Set(cards.map(c=>c.stage))].sort((a,b)=>a-b);
+  if(stages.includes(10)&&stages.includes(20)){const o=document.createElement('option');o.value='early';o.textContent='10% and 20%';$('stageFilter').append(o);}
+  for(const stage of stages){const o=document.createElement('option');o.value=String(stage);o.textContent=stage+'%';$('stageFilter').append(o);}
+  const dotMismatch = c => {const a=entry(c);return Number.isInteger(a.apparent_count) && !a.uncountable && (a.points || []).length !== a.apparent_count;};
+  const needsAttention = c => dotMismatch(c) || (manualAttention.has(c.id) && !reviewedAttention.has(c.id));
+  const visibleIndices = () => cards.map((c,i)=>i).filter(i=>{const f=$('stageFilter').value,c=cards[i];return f==='all'||(f==='attention'&&needsAttention(c))||(f==='early'&&(c.stage===10||c.stage===20))||String(c.stage)===f;});
+  const isDone = c => {const a=entry(c);return a.uncountable||Number.isInteger(a.apparent_count);};
+  function save() { try {localStorage.setItem(storageKey, JSON.stringify(reviews));$('status').textContent='Saved in this browser';} catch (_) {$('status').textContent='Browser storage unavailable. Export now.';} }
+  function draw() {
+    if (index < 0 || !cards[index]) return;
+    context.fillStyle='#101724';context.fillRect(0,0,480,480);
+    if (image.complete && image.naturalWidth) {context.imageSmoothingEnabled=true;context.drawImage(image,0,0,480,480);}
+    const points=entry(cards[index]).points || [];
+    for (const p of points) {context.beginPath();context.arc((p[0]+0.5)*10,(p[1]+0.5)*10,7,0,Math.PI*2);context.fillStyle='#ffffff';context.fill();context.lineWidth=2;context.strokeStyle='#ff354b';context.stroke();}
+  }
+  function render() {
+    const visible=visibleIndices();
+    if (!visible.length) { index=-1;$('cardMeta').textContent='No cards need attention';$('objectName').textContent='';$('progress').textContent='';$('attentionNote').textContent='';$('markReviewed').hidden=true;context.clearRect(0,0,480,480);return; }
+    if (!visible.includes(index)) index=visible[0];
+    const c=cards[index],r=entry(c);
+    $('cardMeta').textContent=`Sample ID ${c.id} | Stage ${c.stage}%`;
+    const notes=[];
+    if (dotMismatch(c)) notes.push(`Count: ${r.apparent_count}; center dots: ${(r.points || []).length}. Reconcile these for point-density training.`);
+    if (manualAttention.has(c.id) && !reviewedAttention.has(c.id)) notes.push((manifest.attention_notes || {})[c.id] || 'Review this annotation.');
+    $('attentionNote').textContent=notes.join(' ');
+    $('markReviewed').hidden=!manualAttention.has(c.id) || reviewedAttention.has(c.id);
+    $('objectName').textContent=c.object_class;
+    const done=cards.filter(isDone).length;
+    const shownDone=visible.filter(i=>isDone(cards[i])).length;
+    $('progress').textContent=`Card ${visible.indexOf(index)+1} of ${visible.length} in filter · ${shownDone} done here · ${done} of ${cards.length} overall`;
+    $('confidence').value=r.confidence || 'unsure';
+    for (const b of $('counts').children) b.classList.toggle('selected',!r.uncountable && Number(b.dataset.count)===r.apparent_count);
+    $('uncertain').classList.toggle('selected',!!r.uncountable);
+    image=new Image();image.onload=draw;image.onerror=()=>{$('status').textContent=`Could not load ${c.image}`;draw();};image.src=c.image;draw();
+  }
+  function update(patch) {if(index<0)return;const c=cards[index];reviews[key(c)]={...entry(c),...patch};save();render();}
+  for(let n=0;n<=9;n++){const b=document.createElement('button');b.type='button';b.textContent=String(n);b.dataset.count=String(n);b.onclick=()=>update({apparent_count:n,uncountable:false});$('counts').append(b);}
+  $('confidence').onchange=()=>update({confidence:$('confidence').value});
+  $('uncertain').onclick=()=>update({apparent_count:null,uncountable:true});
+  $('clearPoints').onclick=()=>update({points:[]});
+  $('clearCard').onclick=()=>update({apparent_count:null,confidence:'unsure',points:[],uncountable:false});
+  $('previous').onclick=()=>{const visible=visibleIndices();if(!visible.length)return;index=visible[Math.max(0,visible.indexOf(index)-1)];render();};
+  $('next').onclick=()=>{const visible=visibleIndices();if(!visible.length)return;index=visible[Math.min(visible.length-1,visible.indexOf(index)+1)];render();};
+  $('stageFilter').onchange=()=>{const visible=visibleIndices();index=visible.find(i=>!isDone(cards[i]))??visible[0];render();};
+  function jumpToSample(){const id=$('sampleJump').value.trim().padStart(4,'0');const found=cards.findIndex(c=>c.id===id);if(found<0){$('status').textContent=`Sample ID ${id} is not in this viewer`;return;}if(!visibleIndices().includes(found))$('stageFilter').value='all';index=found;render();$('status').textContent=`Showing sample ID ${id}`;}
+  $('jumpButton').onclick=jumpToSample;
+  $('sampleJump').onkeydown=e=>{if(e.key==='Enter')jumpToSample();};
+  $('markReviewed').onclick=()=>{if(index<0)return;reviewedAttention.add(cards[index].id);try{localStorage.setItem(storageKey+'-reviewed',JSON.stringify([...reviewedAttention]));}catch(_){}render();};
+  function pointFromEvent(e){const rect=canvas.getBoundingClientRect();return [Math.max(0,Math.min(47,Math.floor((e.clientX-rect.left)/rect.width*48))),Math.max(0,Math.min(47,Math.floor((e.clientY-rect.top)/rect.height*48)))];}
+  canvas.addEventListener('click',e=>{if(index<0||e.shiftKey)return;const p=pointFromEvent(e),pts=[...(entry(cards[index]).points||[])];if(!pts.some(q=>q[0]===p[0]&&q[1]===p[1]))pts.push(p);update({points:pts});});
+  canvas.addEventListener('contextmenu',e=>{e.preventDefault();if(index<0)return;const p=pointFromEvent(e),pts=[...(entry(cards[index]).points||[])];let best=-1,d=Infinity;pts.forEach((q,i)=>{const v=(q[0]-p[0])**2+(q[1]-p[1])**2;if(v<d){d=v;best=i;}});if(best>=0&&d<=16){pts.splice(best,1);update({points:pts});}});
+  canvas.addEventListener('click',e=>{if(e.shiftKey){e.preventDefault();canvas.dispatchEvent(new MouseEvent('contextmenu',{clientX:e.clientX,clientY:e.clientY,bubbles:true}));}});
+  document.addEventListener('keydown',e=>{if(['INPUT','SELECT','TEXTAREA'].includes(document.activeElement.tagName))return;if(e.key==='ArrowRight'){$('next').click();}else if(e.key==='ArrowLeft'){$('previous').click();}else if(/^[0-9]$/.test(e.key)){$('counts').children[Number(e.key)].click();}});
+  $('export').onclick=()=>{const payload={schema:'sd35-block20-pca48-blind-v1',created_at:new Date().toISOString(),basis_reference_count:manifest.basis_reference_count,annotations:cards.map(c=>({id:c.id,stage:c.stage,object_class:c.object_class,...entry(c)}))};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=manifest.export_filename||'sd35-block20-pca48-annotations.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);};
+  $('import').onclick=()=>$('importFile').click();
+  $('importFile').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const data=JSON.parse(await f.text());if(data.schema!=='sd35-block20-pca48-blind-v1'||!Array.isArray(data.annotations))throw Error('Incompatible annotation file');for(const a of data.annotations){if(cards.some(c=>c.id===a.id&&c.stage===a.stage))reviews[`${a.id}:${a.stage}`]={apparent_count:a.apparent_count,confidence:a.confidence,points:a.points||[],uncountable:!!a.uncountable};}save();render();}catch(err){$('status').textContent=err.message;}e.target.value='';};
+  index=Math.max(0,cards.findIndex(c=>!isDone(c)));
+  render();
+  </script>
+</body>
+</html>

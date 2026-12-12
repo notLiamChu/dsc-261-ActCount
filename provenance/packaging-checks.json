@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-11",
+  "scope": "Packaging and source entry-point checks only; the final report is authoritative for experimental results.",
+  "imported_file_hashes_verified": 2684,
+  "python_files_syntax_checked": 74,
+  "imported_json_files_parsed": 701,
+  "slurm_launchers_syntax_checked": 16,
+  "powershell_scripts_syntax_checked": 7,
+  "manifest_generator": "Executed twice; output byte-identical",
+  "molmo_input_validation": "Existing validate-only entry point passed for five folds",
+  "model_training_or_inference_performed": false,
+  "source_code_changes": false
+}

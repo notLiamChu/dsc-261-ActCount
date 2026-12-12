@@ -1,0 +1,30 @@
+{
+  "CV_count": {
+    "n": 347,
+    "correctness_auc": 0.7006518675123327,
+    "accuracy_at_0.5": 0.7146974063400576,
+    "brier": 0.19248048911198035,
+    "same_fold_within_cell_auc": 0.5
+  },
+  "CV_class_count": {
+    "n": 347,
+    "correctness_auc": 0.7710887949260042,
+    "accuracy_at_0.5": 0.7146974063400576,
+    "brier": 0.18542472191103937,
+    "same_fold_within_cell_auc": 0.5
+  },
+  "Test_count": {
+    "n": 89,
+    "correctness_auc": 0.878412537917088,
+    "accuracy_at_0.5": 0.8651685393258427,
+    "brier": 0.14660215978293306,
+    "same_fold_within_cell_auc": 0.5
+  },
+  "Test_class_count": {
+    "n": 89,
+    "correctness_auc": 0.8645096056622852,
+    "accuracy_at_0.5": 0.7078651685393258,
+    "brier": 0.16335870863413546,
+    "same_fold_within_cell_auc": 0.5
+  }
+}

@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SD3.5 numeracy v3 annotation</title>
+  <style>
+    :root { font: 15px/1.45 system-ui, sans-serif; color: #202936; background: #f3f6f8; }
+    * { box-sizing: border-box; }
+    button, input, select, textarea { font: inherit; }
+    button { cursor: pointer; }
+    header { background: #193b4b; color: white; padding: 14px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+    header h1 { font-size: 20px; margin: 0; }
+    header p { margin: 0; color: #d2e4e9; }
+    .layout { display: grid; grid-template-columns: 280px minmax(0, 1fr); min-height: calc(100vh - 68px); }
+    aside { background: white; border-right: 1px solid #dce5e9; min-width: 0; }
+    .filters { display: grid; gap: 8px; padding: 12px; border-bottom: 1px solid #dce5e9; }
+    .filters input, .filters select, .review input, .review textarea { width: 100%; padding: 8px; border: 1px solid #b5c7d0; border-radius: 6px; background: white; }
+    #list { height: calc(100vh - 275px); overflow: auto; padding: 6px; }
+    .item { width: 100%; display: flex; align-items: center; gap: 9px; padding: 5px; text-align: left; background: white; border: 1px solid transparent; border-radius: 7px; }
+    .item:hover { background: #eef5f7; }
+    .item.active { background: #e3f0f4; border-color: #84b5c4; }
+    .item img { width: 54px; height: 54px; object-fit: cover; border-radius: 4px; }
+    .item small { display: block; color: #667780; }
+    .dot { display: inline-block; width: 9px; height: 9px; background: #b8c1c6; border-radius: 50%; margin-right: 5px; }
+    .dot.correct { background: #168250; } .dot.incorrect { background: #bd413e; } .dot.uncertain { background: #bf8b1d; }
+    main { padding: 18px clamp(14px, 3vw, 40px) 40px; min-width: 0; }
+    .topline { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; }
+    h2 { margin: 0 0 10px; font-size: 21px; }
+    .nav { display: flex; gap: 7px; }
+    button { border: 1px solid #adbec8; border-radius: 7px; background: white; color: #203441; padding: 7px 11px; }
+    button:hover { background: #eef5f7; }
+    figure { margin: 0; background: #e6eaec; border-radius: 9px; min-height: 280px; display: grid; place-items: center; }
+    figure img { display: block; max-width: 100%; max-height: min(66vh, 850px); object-fit: contain; }
+    .facts { color: #61717a; margin: 10px 0 16px; }
+    .review { background: white; border: 1px solid #dce5e9; padding: 16px; border-radius: 9px; max-width: 900px; }
+    .review h3 { margin: 0 0 9px; }
+    .count-buttons { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 14px; }
+    .count-buttons button { min-width: 43px; }
+    .count-buttons button.active { background: #d9f0e5; border-color: #188453; }
+    .review label { display: block; font-weight: 600; margin: 9px 0 4px; }
+    #observed { max-width: 130px; }
+    #note { min-height: 60px; resize: vertical; }
+    .review-actions { display: flex; flex-wrap: wrap; gap: 7px; margin: 12px 0; }
+    #uncertain.active { background: #fff0c9; border-color: #bf8b1d; }
+    .small { color: #687781; font-size: 12px; }
+    #message { min-height: 22px; color: #34667a; }
+    @media (max-width: 780px) { .layout { display: block; } #list { height: 185px; } figure img { max-height: 52vh; } }
+  </style>
+  <script src="manifest.js"></script>
+  <script src="reviews.js"></script>
+</head>
+<body>
+  <header><h1>SD3.5 numeracy v3 annotation</h1><p id="summary">Loading samples</p></header>
+  <div class="layout">
+    <aside>
+      <div class="filters">
+        <input id="search" type="search" placeholder="Search class or image ID" aria-label="Search samples">
+        <select id="classFilter" aria-label="Class filter"><option value="all">All classes</option></select>
+        <select id="countFilter" aria-label="Target count filter"><option value="all">All target counts</option><option>3</option><option>4</option><option>5</option><option>6</option></select>
+        <select id="statusFilter" aria-label="Annotation filter"><option value="all">All annotations</option><option value="unreviewed">Unreviewed</option><option value="correct">Correct</option><option value="incorrect">Incorrect</option><option value="uncertain">Uncertain</option></select>
+        <span id="filterCount" class="small"></span>
+      </div>
+      <div id="list"></div>
+    </aside>
+    <main>
+      <div class="topline"><h2 id="title">Sample</h2><div class="nav"><button id="prev" type="button">Previous</button><button id="next" type="button">Next</button></div></div>
+      <figure><a id="fullImage" target="_blank" rel="noopener" title="Open full-resolution image"><img id="image" alt="Generated image"></a></figure>
+      <p class="facts" id="facts"></p>
+      <section class="review">
+        <h3>How many requested objects are visible?</h3>
+        <p class="small">Count distinct requested objects. The label is calculated from your observed count and the target count. Mark ambiguous or uncountable images uncertain; those can be excluded from training.</p>
+        <div class="count-buttons" id="countButtons"></div>
+        <label for="observed">Observed count (use this for counts above 9)</label><input id="observed" type="number" min="0" step="1" inputmode="numeric">
+        <div class="review-actions"><button id="uncertain" type="button">Mark uncertain</button><button id="clear" type="button">Clear annotation</button></div>
+        <label for="note">Notes (optional)</label><textarea id="note" placeholder="For example: merged objects, partial object, wrong class"></textarea>
+        <p id="decision"></p>
+        <div class="review-actions"><button id="export" type="button">Export reviews JSON</button><button id="import" type="button">Import reviews JSON</button><input id="importFile" type="file" accept="application/json,.json" hidden></div>
+        <p class="small">Edits save in this browser. Export a JSON backup regularly and when you finish. Arrow keys move between images; number keys 0–9 enter a count; U marks uncertain when no text field is active.</p>
+        <p id="message" role="status"></p>
+      </section>
+    </main>
+  </div>
+  <script>
+    'use strict';
+    const samples = (window.V3_SAMPLES || []).sort((a, b) => Number(a.id) - Number(b.id));
+    const sampleById = new Map(samples.map(s => [s.id, s]));
+    const $ = id => document.getElementById(id);
+    const storageKey = 'sd35-numeracy-v3-annotations';
+    let reviews = {...(window.V3_DEFAULT_REVIEWS || {})};
+    try { const saved = localStorage.getItem(storageKey); if (saved) reviews = JSON.parse(saved) || reviews; } catch (_) { /* use bundled reviews */ }
+    let selected = samples[0]?.id;
+    const annotation = id => reviews[id] || {observed_count: null, annotation_status: 'unreviewed', notes: ''};
+    const save = () => { try { localStorage.setItem(storageKey, JSON.stringify(reviews)); $('message').textContent = 'Saved in this browser'; } catch (_) { $('message').textContent = 'Browser storage unavailable; export your reviews now.'; } };
+    function statusFor(s) {
+      const r = annotation(s.id);
+      if (r.annotation_status === 'uncertain') return 'uncertain';
+      if (Number.isInteger(r.observed_count) && r.observed_count >= 0) return r.observed_count === Number(s.target_count) ? 'correct' : 'incorrect';
+      return 'unreviewed';
+    }
+    function visible() {
+      const q = $('search').value.trim().toLowerCase();
+      return samples.filter(s => (!q || s.id.includes(q) || s.object_class.toLowerCase().includes(q)) &&
+        ($('classFilter').value === 'all' || s.object_class === $('classFilter').value) &&
+        ($('countFilter').value === 'all' || String(s.target_count) === $('countFilter').value) &&
+        ($('statusFilter').value === 'all' || statusFor(s) === $('statusFilter').value));
+    }
+    function renderList() {
+      const list = $('list'); list.replaceChildren();
+      const rows = visible();
+      for (const s of rows) {
+        const button = document.createElement('button'); button.type = 'button'; button.className = 'item' + (s.id === selected ? ' active' : ''); button.onclick = () => select(s.id);
+        const image = document.createElement('img'); image.src = s.image; image.alt = ''; image.loading = 'lazy';
+        const info = document.createElement('span');
+        const dot = document.createElement('span'); dot.className = 'dot ' + statusFor(s);
+        info.append(dot, document.createTextNode(`${s.object_class} × ${s.target_count}`));
+        const sub = document.createElement('small'); sub.textContent = `#${s.id} · replicate ${Number(s.replicate) + 1}/15`; info.append(sub);
+        button.append(image, info); list.append(button);
+      }
+      list.querySelector('.active')?.scrollIntoView({block: 'nearest'});
+      $('filterCount').textContent = `${rows.length} of ${samples.length} shown`;
+      const counts = {correct: 0, incorrect: 0, uncertain: 0, unreviewed: 0};
+      for (const s of samples) counts[statusFor(s)]++;
+      $('summary').textContent = `${samples.length} images · ${counts.correct + counts.incorrect + counts.uncertain} annotated · ${counts.correct} correct · ${counts.incorrect} incorrect · ${counts.uncertain} uncertain`;
+    }
+    function select(id) {
+      const s = sampleById.get(id); if (!s) return;
+      selected = id;
+      $('title').textContent = `#${s.id}: ${s.object_class} × ${s.target_count}`;
+      $('image').src = s.image; $('image').alt = `Generated image for ${s.target_count} ${s.object_class}`;
+      $('fullImage').href = s.image;
+      $('facts').textContent = `Target: ${s.target_count} ${s.object_class} · replicate ${Number(s.replicate) + 1}/15 · seed ${s.seed}`;
+      const r = annotation(id);
+      $('observed').value = r.observed_count ?? '';
+      $('note').value = r.notes || '';
+      $('uncertain').classList.toggle('active', r.annotation_status === 'uncertain');
+      document.querySelectorAll('[data-count]').forEach(button => button.classList.toggle('active', r.annotation_status !== 'uncertain' && Number(button.dataset.count) === r.observed_count));
+      $('decision').textContent = `Label: ${statusFor(s)}`;
+      renderList();
+    }
+    function setCount(value) {
+      if (!Number.isInteger(value) || value < 0) return;
+      const prior = annotation(selected);
+      reviews[selected] = {...prior, observed_count: value, annotation_status: value === Number(sampleById.get(selected).target_count) ? 'correct' : 'incorrect'};
+      save(); select(selected);
+    }
+    function move(delta) {
+      const rows = visible(); const at = rows.findIndex(s => s.id === selected);
+      const next = at >= 0 ? rows[at + delta] : (delta > 0 ? rows.find(s => Number(s.id) > Number(selected)) : [...rows].reverse().find(s => Number(s.id) < Number(selected)));
+      if (next) select(next.id);
+    }
+    function applyFilters() { const rows = visible(); if (rows.length) select(rows[0].id); else { renderList(); $('title').textContent = 'No matching images'; } }
+    for (const name of [...new Set(samples.map(s => s.object_class))].sort()) { const option = document.createElement('option'); option.value = name; option.textContent = name; $('classFilter').append(option); }
+    for (let n = 0; n <= 9; n++) { const button = document.createElement('button'); button.type = 'button'; button.dataset.count = String(n); button.textContent = String(n); button.onclick = () => setCount(n); $('countButtons').append(button); }
+    $('observed').onchange = () => { const raw = $('observed').value.trim(); if (raw === '') { const prior = annotation(selected); reviews[selected] = {...prior, observed_count: null, annotation_status: 'unreviewed'}; save(); select(selected); } else setCount(Number(raw)); };
+    $('uncertain').onclick = () => { const prior = annotation(selected); reviews[selected] = {...prior, annotation_status: prior.annotation_status === 'uncertain' ? 'unreviewed' : 'uncertain', observed_count: null}; save(); select(selected); };
+    $('clear').onclick = () => { reviews[selected] = {observed_count: null, annotation_status: 'unreviewed', notes: ''}; save(); select(selected); };
+    $('note').oninput = () => { reviews[selected] = {...annotation(selected), notes: $('note').value}; save(); };
+    $('prev').onclick = () => move(-1); $('next').onclick = () => move(1);
+    for (const id of ['search', 'classFilter', 'countFilter', 'statusFilter']) $(id).addEventListener(id === 'search' ? 'input' : 'change', applyFilters);
+    $('export').onclick = () => {
+      const data = samples.map(s => ({id: s.id, image_path: s.image.replace(/^images\//, ''), object_class: s.object_class, target_count: Number(s.target_count), replicate: Number(s.replicate), seed: s.seed, observed_count: annotation(s.id).observed_count, annotation_status: statusFor(s), notes: annotation(s.id).notes || ''}));
+      const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], {type: 'application/json'}));
+      const link = document.createElement('a'); link.href = url; link.download = `sd35-numeracy-v3-reviews-${new Date().toISOString().slice(0, 10)}.json`; link.click(); setTimeout(() => URL.revokeObjectURL(url), 1000);
+    };
+    $('import').onclick = () => $('importFile').click();
+    $('importFile').onchange = async () => {
+      const file = $('importFile').files[0]; if (!file) return;
+      try {
+        const data = JSON.parse(await file.text());
+        if (!Array.isArray(data) || data.length !== samples.length || data.some(row => !sampleById.has(String(row.id)))) throw Error('Expected one row per sample in this 600-image dataset.');
+        const next = {};
+        for (const row of data) {
+          const id = String(row.id);
+          if (next[id]) throw Error(`Duplicate image ID ${id}`);
+          const count = row.observed_count === null || row.observed_count === '' ? null : Number(row.observed_count);
+          if (count !== null && (!Number.isInteger(count) || count < 0)) throw Error(`Invalid count for ${id}`);
+          if (!['unreviewed', 'correct', 'incorrect', 'uncertain'].includes(row.annotation_status)) throw Error(`Invalid status for ${id}`);
+          next[id] = {observed_count: count, annotation_status: row.annotation_status, notes: String(row.notes || '')};
+        }
+        reviews = next; save(); select(selected); $('message').textContent = `Imported ${data.length} rows from ${file.name}`;
+      } catch (error) { $('message').textContent = `Import failed: ${error.message}`; }
+      $('importFile').value = '';
+    };
+    document.addEventListener('keydown', event => {
+      if (['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement?.tagName)) return;
+      if (event.key === 'ArrowLeft') move(-1);
+      else if (event.key === 'ArrowRight') move(1);
+      else if (/^[0-9]$/.test(event.key)) setCount(Number(event.key));
+      else if (event.key.toLowerCase() === 'u') $('uncertain').click();
+    });
+    if (samples.length) select(selected); else $('summary').textContent = 'No manifest loaded';
+  </script>
+</body>
+</html>

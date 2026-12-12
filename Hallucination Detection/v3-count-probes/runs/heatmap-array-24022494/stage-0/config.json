@@ -1,0 +1,56 @@
+{
+  "data_root": "/work/hdd/bbjr/lchu4/sd35-numeracy-v3",
+  "reviews": "/u/lchu4/sd35-v3-heatmap-count/sd35-v3-reviews.json",
+  "splits": "/u/lchu4/sd35-v3-heatmap-count/splits.csv",
+  "output_dir": "/u/lchu4/sd35-v3-heatmap-count/runs/heatmap-array-24022494/stage-0",
+  "stage": 0,
+  "pca_channels": 48,
+  "pca_pixels_per_image": 128,
+  "epochs": 24,
+  "batch_size": 16,
+  "seed": 42,
+  "device": "cuda",
+  "validate_only": false,
+  "device_resolved": "cuda",
+  "models": [
+    "target",
+    "prompt-hist",
+    "energy-3",
+    "energy-12",
+    "energy-48",
+    "energy-all"
+  ],
+  "energy_cutoffs": [
+    3,
+    12,
+    48
+  ],
+  "heatmap_channels": {
+    "energy-3": [
+      0
+    ],
+    "energy-12": [
+      1
+    ],
+    "energy-48": [
+      2
+    ],
+    "energy-all": [
+      0,
+      1,
+      2
+    ]
+  },
+  "count_values": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "development_examples": 432,
+  "test_used": false
+}

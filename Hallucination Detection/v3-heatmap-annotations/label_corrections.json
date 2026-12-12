@@ -1,0 +1,14 @@
+[
+  {
+    "id": "0487",
+    "original_observed_count": 3,
+    "corrected_observed_count": 6,
+    "reason": "The final PNG visibly contains two rows of three cups. The original review counted only one row."
+  },
+  {
+    "id": "0475",
+    "original_observed_count": 4,
+    "corrected_observed_count": 5,
+    "reason": "The final PNG visibly contains five distinct dogs. The original review recorded four."
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "path": "cnn_sam_repro.zip",
+    "bytes": 115418807,
+    "sha256": "f68598463436d235ad9f3c0225b9ffcb659ab95a05f9c17ad217b15308a0c4d3"
+  },
+  {
+    "path": "Archive/share-legacy/sd35-b20-20pct-source.tar.gz",
+    "bytes": 315207,
+    "sha256": "c48eecb58667a475e215127b750fbd6a311fc7dafcbcaf5b293c6cef39976e00"
+  },
+  {
+    "path": "Hallucination Detection/v3-density-count/sd35-v3-aligned-baselines-update.tar.gz",
+    "bytes": 15993,
+    "sha256": "1cd450128c02fa18019e9957e7c3cc6789965c73b3e4ff88b84c0cb115fc80fd"
+  },
+  {
+    "path": "Hallucination Detection/v3-vlm-timecourse/molmo-timing-update.tar.gz",
+    "bytes": 3081,
+    "sha256": "175ecd7ed974681195401536cfddbc897a58ca34cd880e9aca2e9b27efba6b80"
+  },
+  {
+    "path": "Hallucination Detection/v3-vlm-timecourse/sd35-v3-vlm-timecourse-all-folds-update.tar.gz",
+    "bytes": 4553,
+    "sha256": "c90ec6b7611738511a5634714073e75ba146972ba4d045b575f79a55540a07fd"
+  },
+  {
+    "path": "Hallucination Detection/v3-vlm-timecourse/molmo2-all-folds-results.zip",
+    "bytes": 21126,
+    "sha256": "1b47676f63578a45a70b6564b5bd2af53b20e8a630a2be448ec23bd5a43c785d"
+  },
+  {
+    "path": "Hallucination Detection/v3-vlm-timecourse/molmo2-fold0-pca48-data.zip",
+    "bytes": 3391,
+    "sha256": "dd2150b487149a2221c95bbf5ab98d5b0c1185f54e0fdbf4ef85bd3392c7fecc"
+  }
+]

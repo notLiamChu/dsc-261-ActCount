@@ -1,0 +1,1040 @@
+===== block20_000
+N=540; centre cells per image == SAM count: 0.998 (collisions merge centres)
+input block20_000 from data\feat\block20_000.npy: (540, 1536, 48, 48)
+fold 0: 38s thr=0.225  count exact vs human 0.417
+fold 1: 33s thr=0.225  count exact vs human 0.454
+fold 2: 28s thr=0.200  count exact vs human 0.528
+fold 3: 26s thr=0.200  count exact vs human 0.481
+fold 4: 26s thr=0.250  count exact vs human 0.509
+{
+ "n": 540,
+ "thresholds_by_fold": [
+  0.225,
+  0.225,
+  0.2,
+  0.2,
+  0.25
+ ],
+ "count_exact_vs_human": 0.4777777777777778,
+ "count_exact_vs_human_ci95": [
+  0.4388888888888889,
+  0.5185185185185185
+ ],
+ "count_within1_vs_human": 0.8074074074074075,
+ "count_mae_vs_human": 0.7814814814814814,
+ "count_bias_vs_human": 0.16666666666666666,
+ "count_exact_vs_sam": 0.4740740740740741,
+ "correctness_acc": 0.6666666666666666,
+ "correctness_acc_ci95": [
+  0.6277777777777778,
+  0.7055555555555556
+ ],
+ "correctness_auc": 0.7681907433380084,
+ "correctness_auc_ci95": [
+  0.7297791525709788,
+  0.8058470570833658
+ ],
+ "fail_recall": 0.7782608695652173,
+ "fail_precision": 0.5811688311688312,
+ "by_target": {
+  "3": {
+   "count_exact": 0.6187050359712231,
+   "count_exact_ci95": [
+    0.5394716905901117,
+    0.7007464010543389
+   ],
+   "correctness_acc": 0.6834532374100719,
+   "n": 139
+  },
+  "4": {
+   "count_exact": 0.5303030303030303,
+   "count_exact_ci95": [
+    0.44613138686131387,
+    0.611121103117506
+   ],
+   "correctness_acc": 0.6287878787878788,
+   "n": 132
+  },
+  "5": {
+   "count_exact": 0.375,
+   "count_exact_ci95": [
+    0.2926787788286046,
+    0.4604738936123826
+   ],
+   "correctness_acc": 0.6617647058823529,
+   "n": 136
+  },
+  "6": {
+   "count_exact": 0.38345864661654133,
+   "count_exact_ci95": [
+    0.30327247888723297,
+    0.4628205517744287
+   ],
+   "correctness_acc": 0.6917293233082706,
+   "n": 133
+  }
+ },
+ "feature": "block20_000"
+}
+
+
+===== block20_010
+N=540; centre cells per image == SAM count: 0.998 (collisions merge centres)
+input block20_010 from data\feat\block20_010.npy: (540, 1536, 48, 48)
+fold 0: 37s thr=0.300  count exact vs human 0.852
+fold 1: 29s thr=0.275  count exact vs human 0.787
+fold 2: 34s thr=0.325  count exact vs human 0.824
+fold 3: 45s thr=0.275  count exact vs human 0.861
+fold 4: 34s thr=0.325  count exact vs human 0.824
+{
+ "n": 540,
+ "thresholds_by_fold": [
+  0.3,
+  0.275,
+  0.325,
+  0.275,
+  0.325
+ ],
+ "count_exact_vs_human": 0.8296296296296296,
+ "count_exact_vs_human_ci95": [
+  0.7962962962962963,
+  0.8611111111111112
+ ],
+ "count_within1_vs_human": 0.9537037037037037,
+ "count_mae_vs_human": 0.24444444444444444,
+ "count_bias_vs_human": 0.08888888888888889,
+ "count_exact_vs_sam": 0.8240740740740741,
+ "correctness_acc": 0.9,
+ "correctness_acc_ci95": [
+  0.8740740740740741,
+  0.924074074074074
+ ],
+ "correctness_auc": 0.9373211781206172,
+ "correctness_auc_ci95": [
+  0.9128498463536019,
+  0.9573265054447126
+ ],
+ "fail_recall": 0.9173913043478261,
+ "fail_precision": 0.8577235772357723,
+ "by_target": {
+  "3": {
+   "count_exact": 0.8489208633093526,
+   "count_exact_ci95": [
+    0.7851851851851852,
+    0.9051094890510949
+   ],
+   "correctness_acc": 0.8776978417266187,
+   "n": 139
+  },
+  "4": {
+   "count_exact": 0.8333333333333334,
+   "count_exact_ci95": [
+    0.7633488832343794,
+    0.8934469829089641
+   ],
+   "correctness_acc": 0.9015151515151515,
+   "n": 132
+  },
+  "5": {
+   "count_exact": 0.8602941176470589,
+   "count_exact_ci95": [
+    0.8014705882352942,
+    0.916030534351145
+   ],
+   "correctness_acc": 0.9117647058823529,
+   "n": 136
+  },
+  "6": {
+   "count_exact": 0.7744360902255639,
+   "count_exact_ci95": [
+    0.7033832097457627,
+    0.8387096774193549
+   ],
+   "correctness_acc": 0.9097744360902256,
+   "n": 133
+  }
+ },
+ "feature": "block20_010"
+}
+
+
+===== block20_020
+N=540; centre cells per image == SAM count: 0.998 (collisions merge centres)
+input block20_020 from data\feat\block20_020.npy: (540, 1536, 48, 48)
+fold 0: 45s thr=0.225  count exact vs human 0.861
+fold 1: 34s thr=0.350  count exact vs human 0.898
+fold 2: 39s thr=0.325  count exact vs human 0.880
+fold 3: 34s thr=0.100  count exact vs human 0.833
+fold 4: 36s thr=0.175  count exact vs human 0.880
+{
+ "n": 540,
+ "thresholds_by_fold": [
+  0.225,
+  0.35,
+  0.325,
+  0.1,
+  0.175
+ ],
+ "count_exact_vs_human": 0.8703703703703703,
+ "count_exact_vs_human_ci95": [
+  0.8407407407407408,
+  0.8962962962962963
+ ],
+ "count_within1_vs_human": 0.9592592592592593,
+ "count_mae_vs_human": 0.18518518518518517,
+ "count_bias_vs_human": 0.10740740740740741,
+ "count_exact_vs_sam": 0.8666666666666667,
+ "correctness_acc": 0.924074074074074,
+ "correctness_acc_ci95": [
+  0.9,
+  0.9444444444444444
+ ],
+ "correctness_auc": 0.9540813464235623,
+ "correctness_auc_ci95": [
+  0.934229420388149,
+  0.9713657064151298
+ ],
+ "fail_recall": 0.9347826086956522,
+ "fail_precision": 0.8921161825726142,
+ "by_target": {
+  "3": {
+   "count_exact": 0.8992805755395683,
+   "count_exact_ci95": [
+    0.8456348556774158,
+    0.9444540229885057
+   ],
+   "correctness_acc": 0.9496402877697842,
+   "n": 139
+  },
+  "4": {
+   "count_exact": 0.8484848484848485,
+   "count_exact_ci95": [
+    0.7810039261225393,
+    0.9058017465626161
+   ],
+   "correctness_acc": 0.9166666666666666,
+   "n": 132
+  },
+  "5": {
+   "count_exact": 0.8602941176470589,
+   "count_exact_ci95": [
+    0.8,
+    0.91490589198036
+   ],
+   "correctness_acc": 0.9044117647058824,
+   "n": 136
+  },
+  "6": {
+   "count_exact": 0.8721804511278195,
+   "count_exact_ci95": [
+    0.8142774086378738,
+    0.9236641221374046
+   ],
+   "correctness_acc": 0.924812030075188,
+   "n": 133
+  }
+ },
+ "feature": "block20_020"
+}
+
+
+===== block20_030
+N=540; centre cells per image == SAM count: 0.998 (collisions merge centres)
+input block20_030 from data\feat\block20_030.npy: (540, 1536, 48, 48)
+fold 0: 36s thr=0.475  count exact vs human 0.870
+fold 1: 33s thr=0.325  count exact vs human 0.898
+fold 2: 46s thr=0.250  count exact vs human 0.880
+fold 3: 40s thr=0.225  count exact vs human 0.898
+fold 4: 35s thr=0.275  count exact vs human 0.898
+{
+ "n": 540,
+ "thresholds_by_fold": [
+  0.475,
+  0.325,
+  0.25,
+  0.225,
+  0.275
+ ],
+ "count_exact_vs_human": 0.8888888888888888,
+ "count_exact_vs_human_ci95": [
+  0.8629629629629629,
+  0.9148148148148149
+ ],
+ "count_within1_vs_human": 0.9648148148148148,
+ "count_mae_vs_human": 0.17777777777777778,
+ "count_bias_vs_human": 0.025925925925925925,
+ "count_exact_vs_sam": 0.8814814814814815,
+ "correctness_acc": 0.937037037037037,
+ "correctness_acc_ci95": [
+  0.9148148148148149,
+  0.9574074074074074
+ ],
+ "correctness_auc": 0.9630014025245442,
+ "correctness_auc_ci95": [
+  0.9450903692656698,
+  0.9784126676909279
+ ],
+ "fail_recall": 0.9391304347826087,
+ "fail_precision": 0.9152542372881356,
+ "by_target": {
+  "3": {
+   "count_exact": 0.935251798561151,
+   "count_exact_ci95": [
+    0.8926041716962001,
+    0.973158836689038
+   ],
+   "correctness_acc": 0.9712230215827338,
+   "n": 139
+  },
+  "4": {
+   "count_exact": 0.9015151515151515,
+   "count_exact_ci95": [
+    0.8461382113821139,
+    0.9504132231404959
+   ],
+   "correctness_acc": 0.9318181818181818,
+   "n": 132
+  },
+  "5": {
+   "count_exact": 0.8897058823529411,
+   "count_exact_ci95": [
+    0.8345864661654135,
+    0.9384615384615385
+   ],
+   "correctness_acc": 0.9338235294117647,
+   "n": 136
+  },
+  "6": {
+   "count_exact": 0.8270676691729323,
+   "count_exact_ci95": [
+    0.7622950819672131,
+    0.8888888888888888
+   ],
+   "correctness_acc": 0.9097744360902256,
+   "n": 133
+  }
+ },
+ "feature": "block20_030"
+}
+
+
+===== block20_040
+N=540; centre cells per image == SAM count: 0.998 (collisions merge centres)
+input block20_040 from data\feat\block20_040.npy: (540, 1536, 48, 48)
+fold 0: 33s thr=0.375  count exact vs human 0.880
+fold 1: 45s thr=0.300  count exact vs human 0.889
+fold 2: 34s thr=0.125  count exact vs human 0.861
+fold 3: 39s thr=0.100  count exact vs human 0.880
+fold 4: 37s thr=0.125  count exact vs human 0.870
+{
+ "n": 540,
+ "thresholds_by_fold": [
+  0.375,
+  0.3,
+  0.125,
+  0.1,
+  0.125
+ ],
+ "count_exact_vs_human": 0.8759259259259259,
+ "count_exact_vs_human_ci95": [
+  0.8481018518518518,
+  0.9037037037037037
+ ],
+ "count_within1_vs_human": 0.9574074074074074,
+ "count_mae_vs_human": 0.1962962962962963,
+ "count_bias_vs_human": 0.09259259259259259,
+ "count_exact_vs_sam": 0.8685185185185185,
+ "correctness_acc": 0.9296296296296296,
+ "correctness_acc_ci95": [
+  0.9074074074074074,
+  0.95
+ ],
+ "correctness_auc": 0.9524123422159888,
+ "correctness_auc_ci95": [
+  0.9309471831917652,
+  0.9702532081415122
+ ],
+ "fail_recall": 0.9521739130434783,
+ "fail_precision": 0.8902439024390244,
+ "by_target": {
+  "3": {
+   "count_exact": 0.8992805755395683,
+   "count_exact_ci95": [
+    0.8432799239098624,
+    0.9473879142300193
+   ],
+   "correctness_acc": 0.9280575539568345,
+   "n": 139
+  },
+  "4": {
+   "count_exact": 0.8712121212121212,
+   "count_exact_ci95": [
+    0.8106060606060606,
+    0.9270176006592888
+   ],
+   "correctness_acc": 0.9318181818181818,
+   "n": 132
+  },
+  "5": {
+   "count_exact": 0.8823529411764706,
+   "count_exact_ci95": [
+    0.8281172392384106,
+    0.9326958955223881
+   ],
+   "correctness_acc": 0.9264705882352942,
+   "n": 136
+  },
+  "6": {
+   "count_exact": 0.849624060150376,
+   "count_exact_ci95": [
+    0.78570230105465,
+    0.9083982905063971
+   ],
+   "correctness_acc": 0.9323308270676691,
+   "n": 133
+  }
+ },
+ "feature": "block20_040"
+}
+
+
+===== block20_050
+N=540; centre cells per image == SAM count: 0.998 (collisions merge centres)
+input block20_050 from data\feat\block20_050.npy: (540, 1536, 48, 48)
+fold 0: 34s thr=0.225  count exact vs human 0.843
+fold 1: 33s thr=0.425  count exact vs human 0.852
+fold 2: 36s thr=0.150  count exact vs human 0.861
+fold 3: 43s thr=0.100  count exact vs human 0.852
+fold 4: 37s thr=0.350  count exact vs human 0.898
+{
+ "n": 540,
+ "thresholds_by_fold": [
+  0.225,
+  0.425,
+  0.15,
+  0.1,
+  0.35
+ ],
+ "count_exact_vs_human": 0.8611111111111112,
+ "count_exact_vs_human_ci95": [
+  0.8314814814814815,
+  0.8888888888888888
+ ],
+ "count_within1_vs_human": 0.9537037037037037,
+ "count_mae_vs_human": 0.23148148148148148,
+ "count_bias_vs_human": 0.09444444444444444,
+ "count_exact_vs_sam": 0.8537037037037037,
+ "correctness_acc": 0.9166666666666666,
+ "correctness_acc_ci95": [
+  0.8925925925925926,
+  0.9388888888888889
+ ],
+ "correctness_auc": 0.932328190743338,
+ "correctness_auc_ci95": [
+  0.9078448749122098,
+  0.9543704657487675
+ ],
+ "fail_recall": 0.9478260869565217,
+ "fail_precision": 0.8685258964143426,
+ "by_target": {
+  "3": {
+   "count_exact": 0.8848920863309353,
+   "count_exact_ci95": [
+    0.8306451612903226,
+    0.9363057324840764
+   ],
+   "correctness_acc": 0.920863309352518,
+   "n": 139
+  },
+  "4": {
+   "count_exact": 0.8787878787878788,
+   "count_exact_ci95": [
+    0.8175167999073109,
+    0.9319785541335178
+   ],
+   "correctness_acc": 0.9318181818181818,
+   "n": 132
+  },
+  "5": {
+   "count_exact": 0.8676470588235294,
+   "count_exact_ci95": [
+    0.8091603053435115,
+    0.9218777703900709
+   ],
+   "correctness_acc": 0.9264705882352942,
+   "n": 136
+  },
+  "6": {
+   "count_exact": 0.8120300751879699,
+   "count_exact_ci95": [
+    0.7461363636363636,
+    0.8750428082191778
+   ],
+   "correctness_acc": 0.8872180451127819,
+   "n": 133
+  }
+ },
+ "feature": "block20_050"
+}
+
+
+===== latent_000
+N=540; centre cells per image == SAM count: 0.998 (collisions merge centres)
+input latent_000 from data\feat\latent_000.npy: (540, 16, 48, 48)
+fold 0: 33s thr=0.175  count exact vs human 0.167
+fold 1: 28s thr=0.200  count exact vs human 0.231
+fold 2: 30s thr=0.200  count exact vs human 0.259
+fold 3: 35s thr=0.200  count exact vs human 0.231
+fold 4: 29s thr=0.200  count exact vs human 0.222
+{
+ "n": 540,
+ "thresholds_by_fold": [
+  0.175,
+  0.2,
+  0.2,
+  0.2,
+  0.2
+ ],
+ "count_exact_vs_human": 0.2222222222222222,
+ "count_exact_vs_human_ci95": [
+  0.18703703703703703,
+  0.25555555555555554
+ ],
+ "count_within1_vs_human": 0.5944444444444444,
+ "count_mae_vs_human": 1.4259259259259258,
+ "count_bias_vs_human": 0.044444444444444446,
+ "count_exact_vs_sam": 0.22407407407407406,
+ "correctness_acc": 0.4888888888888889,
+ "correctness_acc_ci95": [
+  0.4462962962962963,
+  0.5296296296296297
+ ],
+ "correctness_auc": 0.6222861150070126,
+ "correctness_auc_ci95": [
+  0.5714264974282396,
+  0.6705271789482165
+ ],
+ "fail_recall": 0.8043478260869565,
+ "fail_precision": 0.44471153846153844,
+ "by_target": {
+  "3": {
+   "count_exact": 0.2805755395683453,
+   "count_exact_ci95": [
+    0.21125935299295776,
+    0.3597330299026084
+   ],
+   "correctness_acc": 0.37410071942446044,
+   "n": 139
+  },
+  "4": {
+   "count_exact": 0.21212121212121213,
+   "count_exact_ci95": [
+    0.14492276887871855,
+    0.2835847358949931
+   ],
+   "correctness_acc": 0.3712121212121212,
+   "n": 132
+  },
+  "5": {
+   "count_exact": 0.21323529411764705,
+   "count_exact_ci95": [
+    0.14891646966115052,
+    0.2826124437781109
+   ],
+   "correctness_acc": 0.5882352941176471,
+   "n": 136
+  },
+  "6": {
+   "count_exact": 0.18045112781954886,
+   "count_exact_ci95": [
+    0.11811023622047244,
+    0.24812030075187969
+   ],
+   "correctness_acc": 0.6240601503759399,
+   "n": 133
+  }
+ },
+ "feature": "latent_000"
+}
+
+
+===== latent_010
+N=540; centre cells per image == SAM count: 0.998 (collisions merge centres)
+input latent_010 from data\feat\latent_010.npy: (540, 16, 48, 48)
+fold 0: 26s thr=0.225  count exact vs human 0.537
+fold 1: 21s thr=0.200  count exact vs human 0.537
+fold 2: 26s thr=0.250  count exact vs human 0.528
+fold 3: 27s thr=0.225  count exact vs human 0.556
+fold 4: 27s thr=0.250  count exact vs human 0.398
+{
+ "n": 540,
+ "thresholds_by_fold": [
+  0.225,
+  0.2,
+  0.25,
+  0.225,
+  0.25
+ ],
+ "count_exact_vs_human": 0.5111111111111111,
+ "count_exact_vs_human_ci95": [
+  0.4685185185185185,
+  0.5537037037037037
+ ],
+ "count_within1_vs_human": 0.8166666666666667,
+ "count_mae_vs_human": 0.7907407407407407,
+ "count_bias_vs_human": 0.17592592592592593,
+ "count_exact_vs_sam": 0.5111111111111111,
+ "correctness_acc": 0.6759259259259259,
+ "correctness_acc_ci95": [
+  0.6370370370370371,
+  0.7148148148148148
+ ],
+ "correctness_auc": 0.7618092566619916,
+ "correctness_auc_ci95": [
+  0.7205056706178093,
+  0.8006492114122122
+ ],
+ "fail_recall": 0.8217391304347826,
+ "fail_precision": 0.5851393188854489,
+ "by_target": {
+  "3": {
+   "count_exact": 0.5467625899280576,
+   "count_exact_ci95": [
+    0.46714111922141116,
+    0.631578947368421
+   ],
+   "correctness_acc": 0.6115107913669064,
+   "n": 139
+  },
+  "4": {
+   "count_exact": 0.5757575757575758,
+   "count_exact_ci95": [
+    0.4883720930232558,
+    0.6567218651269201
+   ],
+   "correctness_acc": 0.6515151515151515,
+   "n": 132
+  },
+  "5": {
+   "count_exact": 0.47058823529411764,
+   "count_exact_ci95": [
+    0.3880597014925373,
+    0.5583658256880732
+   ],
+   "correctness_acc": 0.6838235294117647,
+   "n": 136
+  },
+  "6": {
+   "count_exact": 0.45112781954887216,
+   "count_exact_ci95": [
+    0.36361803519061586,
+    0.5357360627177699
+   ],
+   "correctness_acc": 0.7593984962406015,
+   "n": 133
+  }
+ },
+ "feature": "latent_010"
+}
+
+
+===== latent_020
+N=540; centre cells per image == SAM count: 0.998 (collisions merge centres)
+input latent_020 from data\feat\latent_020.npy: (540, 16, 48, 48)
+fold 0: 33s thr=0.400  count exact vs human 0.657
+fold 1: 24s thr=0.300  count exact vs human 0.676
+fold 2: 27s thr=0.300  count exact vs human 0.694
+fold 3: 42s thr=0.200  count exact vs human 0.685
+fold 4: 29s thr=0.350  count exact vs human 0.676
+{
+ "n": 540,
+ "thresholds_by_fold": [
+  0.4,
+  0.3,
+  0.3,
+  0.2,
+  0.35
+ ],
+ "count_exact_vs_human": 0.6777777777777778,
+ "count_exact_vs_human_ci95": [
+  0.6388888888888888,
+  0.7166666666666667
+ ],
+ "count_within1_vs_human": 0.8740740740740741,
+ "count_mae_vs_human": 0.5648148148148148,
+ "count_bias_vs_human": -0.07222222222222222,
+ "count_exact_vs_sam": 0.6777777777777778,
+ "correctness_acc": 0.7796296296296297,
+ "correctness_acc_ci95": [
+  0.7444444444444445,
+  0.813009259259259
+ ],
+ "correctness_auc": 0.8319214586255259,
+ "correctness_auc_ci95": [
+  0.7966407055637277,
+  0.8651998348994596
+ ],
+ "fail_recall": 0.8608695652173913,
+ "fail_precision": 0.6947368421052632,
+ "by_target": {
+  "3": {
+   "count_exact": 0.7482014388489209,
+   "count_exact_ci95": [
+    0.6744142001409443,
+    0.8181818181818182
+   ],
+   "correctness_acc": 0.7913669064748201,
+   "n": 139
+  },
+  "4": {
+   "count_exact": 0.696969696969697,
+   "count_exact_ci95": [
+    0.6153846153846154,
+    0.773109243697479
+   ],
+   "correctness_acc": 0.7575757575757576,
+   "n": 132
+  },
+  "5": {
+   "count_exact": 0.6617647058823529,
+   "count_exact_ci95": [
+    0.5833333333333334,
+    0.7419477028347995
+   ],
+   "correctness_acc": 0.7720588235294118,
+   "n": 136
+  },
+  "6": {
+   "count_exact": 0.6015037593984962,
+   "count_exact_ci95": [
+    0.5144875776397515,
+    0.6846153846153846
+   ],
+   "correctness_acc": 0.7969924812030075,
+   "n": 133
+  }
+ },
+ "feature": "latent_020"
+}
+
+
+===== latent_030
+N=540; centre cells per image == SAM count: 0.998 (collisions merge centres)
+input latent_030 from data\feat\latent_030.npy: (540, 16, 48, 48)
+fold 0: 27s thr=0.200  count exact vs human 0.722
+fold 1: 21s thr=0.300  count exact vs human 0.694
+fold 2: 30s thr=0.375  count exact vs human 0.778
+fold 3: 28s thr=0.175  count exact vs human 0.704
+fold 4: 26s thr=0.250  count exact vs human 0.704
+{
+ "n": 540,
+ "thresholds_by_fold": [
+  0.2,
+  0.3,
+  0.375,
+  0.175,
+  0.25
+ ],
+ "count_exact_vs_human": 0.7203703703703703,
+ "count_exact_vs_human_ci95": [
+  0.6833333333333333,
+  0.7574074074074074
+ ],
+ "count_within1_vs_human": 0.8759259259259259,
+ "count_mae_vs_human": 0.5111111111111111,
+ "count_bias_vs_human": 0.12222222222222222,
+ "count_exact_vs_sam": 0.7185185185185186,
+ "correctness_acc": 0.8018518518518518,
+ "correctness_acc_ci95": [
+  0.7666666666666667,
+  0.8333333333333334
+ ],
+ "correctness_auc": 0.8507854137447404,
+ "correctness_auc_ci95": [
+  0.8150859077321595,
+  0.8822429892477699
+ ],
+ "fail_recall": 0.8695652173913043,
+ "fail_precision": 0.7220216606498195,
+ "by_target": {
+  "3": {
+   "count_exact": 0.7266187050359713,
+   "count_exact_ci95": [
+    0.6535353695707391,
+    0.7986588076353176
+   ],
+   "correctness_acc": 0.7553956834532374,
+   "n": 139
+  },
+  "4": {
+   "count_exact": 0.7727272727272727,
+   "count_exact_ci95": [
+    0.6984126984126984,
+    0.8413974591651542
+   ],
+   "correctness_acc": 0.8257575757575758,
+   "n": 132
+  },
+  "5": {
+   "count_exact": 0.7132352941176471,
+   "count_exact_ci95": [
+    0.6350335998146217,
+    0.7846153846153846
+   ],
+   "correctness_acc": 0.7867647058823529,
+   "n": 136
+  },
+  "6": {
+   "count_exact": 0.6691729323308271,
+   "count_exact_ci95": [
+    0.5872929606625259,
+    0.7466936936936935
+   ],
+   "correctness_acc": 0.8421052631578947,
+   "n": 133
+  }
+ },
+ "feature": "latent_030"
+}
+
+
+===== latent_040
+N=540; centre cells per image == SAM count: 0.998 (collisions merge centres)
+input latent_040 from data\feat\latent_040.npy: (540, 16, 48, 48)
+fold 0: 41s thr=0.350  count exact vs human 0.778
+fold 1: 35s thr=0.300  count exact vs human 0.731
+fold 2: 25s thr=0.175  count exact vs human 0.741
+fold 3: 28s thr=0.100  count exact vs human 0.731
+fold 4: 25s thr=0.325  count exact vs human 0.759
+{
+ "n": 540,
+ "thresholds_by_fold": [
+  0.35,
+  0.3,
+  0.175,
+  0.1,
+  0.325
+ ],
+ "count_exact_vs_human": 0.7481481481481481,
+ "count_exact_vs_human_ci95": [
+  0.7111111111111111,
+  0.7833333333333333
+ ],
+ "count_within1_vs_human": 0.8796296296296297,
+ "count_mae_vs_human": 0.5574074074074075,
+ "count_bias_vs_human": 0.2722222222222222,
+ "count_exact_vs_sam": 0.7462962962962963,
+ "correctness_acc": 0.8425925925925926,
+ "correctness_acc_ci95": [
+  0.8111111111111111,
+  0.8722222222222222
+ ],
+ "correctness_auc": 0.8804768583450211,
+ "correctness_auc_ci95": [
+  0.8493922765773086,
+  0.9101150497665146
+ ],
+ "fail_recall": 0.908695652173913,
+ "fail_precision": 0.7655677655677655,
+ "by_target": {
+  "3": {
+   "count_exact": 0.7553956834532374,
+   "count_exact_ci95": [
+    0.6821116797110175,
+    0.8296296296296296
+   ],
+   "correctness_acc": 0.8273381294964028,
+   "n": 139
+  },
+  "4": {
+   "count_exact": 0.7727272727272727,
+   "count_exact_ci95": [
+    0.6959913043478261,
+    0.8428600944510035
+   ],
+   "correctness_acc": 0.8409090909090909,
+   "n": 132
+  },
+  "5": {
+   "count_exact": 0.7426470588235294,
+   "count_exact_ci95": [
+    0.6642335766423357,
+    0.8152945295207119
+   ],
+   "correctness_acc": 0.8235294117647058,
+   "n": 136
+  },
+  "6": {
+   "count_exact": 0.7218045112781954,
+   "count_exact_ci95": [
+    0.6423342828318794,
+    0.797322848058142
+   ],
+   "correctness_acc": 0.8796992481203008,
+   "n": 133
+  }
+ },
+ "feature": "latent_040"
+}
+
+
+===== latent_050
+N=540; centre cells per image == SAM count: 0.998 (collisions merge centres)
+input latent_050 from data\feat\latent_050.npy: (540, 16, 48, 48)
+fold 0: 35s thr=0.125  count exact vs human 0.694
+fold 1: 24s thr=0.300  count exact vs human 0.796
+fold 2: 30s thr=0.200  count exact vs human 0.769
+fold 3: 30s thr=0.150  count exact vs human 0.769
+fold 4: 36s thr=0.275  count exact vs human 0.741
+{
+ "n": 540,
+ "thresholds_by_fold": [
+  0.125,
+  0.3,
+  0.2,
+  0.15,
+  0.275
+ ],
+ "count_exact_vs_human": 0.7537037037037037,
+ "count_exact_vs_human_ci95": [
+  0.7148148148148148,
+  0.7888888888888889
+ ],
+ "count_within1_vs_human": 0.8851851851851852,
+ "count_mae_vs_human": 0.5648148148148148,
+ "count_bias_vs_human": 0.387037037037037,
+ "count_exact_vs_sam": 0.75,
+ "correctness_acc": 0.8462962962962963,
+ "correctness_acc_ci95": [
+  0.812962962962963,
+  0.8759259259259259
+ ],
+ "correctness_auc": 0.89726507713885,
+ "correctness_auc_ci95": [
+  0.8673004163538918,
+  0.9242787137416273
+ ],
+ "fail_recall": 0.908695652173913,
+ "fail_precision": 0.7712177121771218,
+ "by_target": {
+  "3": {
+   "count_exact": 0.7410071942446043,
+   "count_exact_ci95": [
+    0.6666666666666666,
+    0.8129592326139089
+   ],
+   "correctness_acc": 0.7985611510791367,
+   "n": 139
+  },
+  "4": {
+   "count_exact": 0.7575757575757576,
+   "count_exact_ci95": [
+    0.682530454042082,
+    0.8294616709732989
+   ],
+   "correctness_acc": 0.8409090909090909,
+   "n": 132
+  },
+  "5": {
+   "count_exact": 0.8014705882352942,
+   "count_exact_ci95": [
+    0.7352941176470589,
+    0.8661417322834646
+   ],
+   "correctness_acc": 0.8676470588235294,
+   "n": 136
+  },
+  "6": {
+   "count_exact": 0.7142857142857143,
+   "count_exact_ci95": [
+    0.6349058280028429,
+    0.7913827338129495
+   ],
+   "correctness_acc": 0.8796992481203008,
+   "n": 133
+  }
+ },
+ "feature": "latent_050"
+}
+
+
+===== latent_100
+N=540; centre cells per image == SAM count: 0.998 (collisions merge centres)
+input latent_100 from data\feat\latent_100.npy: (540, 16, 48, 48)
+fold 0: 39s thr=0.500  count exact vs human 0.843
+fold 1: 33s thr=0.350  count exact vs human 0.843
+fold 2: 29s thr=0.275  count exact vs human 0.843
+fold 3: 30s thr=0.325  count exact vs human 0.843
+fold 4: 30s thr=0.200  count exact vs human 0.778
+{
+ "n": 540,
+ "thresholds_by_fold": [
+  0.5,
+  0.35,
+  0.275,
+  0.325,
+  0.2
+ ],
+ "count_exact_vs_human": 0.8296296296296296,
+ "count_exact_vs_human_ci95": [
+  0.7981481481481482,
+  0.8611111111111112
+ ],
+ "count_within1_vs_human": 0.9166666666666666,
+ "count_mae_vs_human": 0.31851851851851853,
+ "count_bias_vs_human": 0.025925925925925925,
+ "count_exact_vs_sam": 0.8222222222222222,
+ "correctness_acc": 0.9055555555555556,
+ "correctness_acc_ci95": [
+  0.8796296296296297,
+  0.9296296296296296
+ ],
+ "correctness_auc": 0.9356942496493689,
+ "correctness_auc_ci95": [
+  0.9115666887503265,
+  0.9577743538073278
+ ],
+ "fail_recall": 0.9217391304347826,
+ "fail_precision": 0.8653061224489796,
+ "by_target": {
+  "3": {
+   "count_exact": 0.8705035971223022,
+   "count_exact_ci95": [
+    0.8142774086378738,
+    0.9261744966442953
+   ],
+   "correctness_acc": 0.9064748201438849,
+   "n": 139
+  },
+  "4": {
+   "count_exact": 0.8333333333333334,
+   "count_exact_ci95": [
+    0.7685801652892562,
+    0.8951612903225806
+   ],
+   "correctness_acc": 0.8863636363636364,
+   "n": 132
+  },
+  "5": {
+   "count_exact": 0.8161764705882353,
+   "count_exact_ci95": [
+    0.7538432835820895,
+    0.8787878787878788
+   ],
+   "correctness_acc": 0.9191176470588235,
+   "n": 136
+  },
+  "6": {
+   "count_exact": 0.7969924812030075,
+   "count_exact_ci95": [
+    0.7284634300740163,
+    0.8639469387755102
+   ],
+   "correctness_acc": 0.9097744360902256,
+   "n": 133
+  }
+ },
+ "feature": "latent_100"
+}
+
+

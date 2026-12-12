@@ -1,0 +1,305 @@
+id,class,target,heatmap_count,final_count,final_status,split,fold,basis_reference,task,model,prediction
+0569,bottle,4,4,4,correct,dev,0,False,0,direct-cnn,4.07106876373291
+0336,chair,3,3,3,correct,dev,0,False,0,direct-cnn,4.187236785888672
+0369,bottle,4,4,4,correct,dev,0,False,0,direct-cnn,4.368149280548096
+0360,apple,3,3,3,correct,dev,0,False,0,direct-cnn,4.201306343078613
+0073,dog,4,4,4,correct,dev,0,False,0,direct-cnn,4.034271240234375
+0354,dog,5,4,4,incorrect,dev,0,False,0,direct-cnn,4.117124080657959
+0222,backpack,5,6,6,incorrect,dev,0,False,0,direct-cnn,4.482024669647217
+0366,cup,5,4,4,incorrect,dev,0,False,0,direct-cnn,3.838870048522949
+0118,toy car,5,4,4,incorrect,dev,0,False,0,direct-cnn,4.189218997955322
+0072,dog,3,3,3,correct,dev,0,False,0,direct-cnn,4.237725257873535
+0540,backpack,3,3,3,correct,dev,0,False,0,direct-cnn,4.057295799255371
+0216,chair,3,3,3,correct,dev,0,False,0,direct-cnn,4.015744686126709
+0038,toy car,5,6,6,incorrect,dev,0,False,0,direct-cnn,4.364923477172852
+0179,chair,6,3,3,incorrect,dev,0,False,0,direct-cnn,3.6659319400787354
+0339,chair,6,6,6,correct,dev,0,False,0,direct-cnn,4.434462547302246
+0199,toy car,6,9,9,incorrect,dev,0,False,0,direct-cnn,4.395297050476074
+0593,dog,4,4,4,correct,dev,0,False,0,direct-cnn,3.8883421421051025
+0420,backpack,3,3,3,correct,dev,0,False,0,direct-cnn,4.317539691925049
+0027,umbrella,6,6,6,correct,dev,0,False,0,direct-cnn,4.417575359344482
+0393,dog,4,4,4,correct,dev,0,False,0,direct-cnn,4.13245964050293
+0036,toy car,3,3,3,correct,dev,0,False,0,direct-cnn,4.189569473266602
+0531,bottle,6,5,5,incorrect,dev,0,False,0,direct-cnn,3.787184000015259
+0367,cup,6,3,6,correct,dev,0,False,0,direct-cnn,3.9717040061950684
+0178,chair,5,4,,uncertain,dev,0,False,0,direct-cnn,3.9608991146087646
+0465,umbrella,4,2,2,incorrect,dev,0,False,0,direct-cnn,4.263955593109131
+0239,toy car,6,6,5,incorrect,dev,0,False,0,direct-cnn,4.225674629211426
+0286,cup,5,5,5,correct,dev,0,False,0,direct-cnn,3.9304592609405518
+0274,dog,5,3,,uncertain,dev,0,False,0,direct-cnn,4.356521129608154
+0061,backpack,4,3,3,incorrect,dev,0,False,0,direct-cnn,4.26218318939209
+0262,backpack,5,4,4,incorrect,dev,0,False,0,direct-cnn,4.407187461853027
+0197,toy car,4,4,4,correct,dev,0,False,0,direct-cnn,3.9341514110565186
+0444,cup,3,3,3,correct,dev,0,False,0,direct-cnn,3.994018793106079
+0349,cat,4,4,4,correct,dev,0,False,0,direct-cnn,3.984966278076172
+0311,cat,6,4,4,incorrect,dev,0,False,0,direct-cnn,4.036225318908691
+0315,dog,6,4,4,incorrect,dev,0,False,0,direct-cnn,4.114195823669434
+0331,bottle,6,6,6,correct,dev,0,False,0,direct-cnn,4.330824851989746
+0208,bottle,3,3,3,correct,dev,0,False,0,direct-cnn,3.9539787769317627
+0584,umbrella,3,2,2,incorrect,dev,0,False,0,direct-cnn,4.385081768035889
+0549,cat,4,3,3,incorrect,dev,0,False,0,direct-cnn,4.014833927154541
+0586,umbrella,5,5,5,correct,dev,0,False,0,direct-cnn,4.276901721954346
+0158,toy car,5,4,4,incorrect,dev,0,False,0,direct-cnn,4.165229797363281
+0427,umbrella,6,5,,uncertain,dev,0,False,0,direct-cnn,4.318222999572754
+0270,cat,5,5,5,correct,dev,0,False,0,direct-cnn,4.052582740783691
+0030,cat,5,4,5,correct,dev,0,False,0,direct-cnn,3.9528064727783203
+0154,dog,5,5,5,correct,dev,0,False,0,direct-cnn,4.176788330078125
+0443,apple,6,6,6,correct,dev,0,False,0,direct-cnn,4.353185653686523
+0258,chair,5,4,4,incorrect,dev,0,False,0,direct-cnn,4.167585372924805
+0380,backpack,3,3,3,correct,dev,0,False,0,direct-cnn,4.3321685791015625
+0408,bottle,3,3,3,correct,dev,0,False,0,direct-cnn,4.43712043762207
+0423,backpack,6,6,6,correct,dev,0,False,0,direct-cnn,4.41995906829834
+0042,apple,5,5,5,correct,dev,0,False,0,direct-cnn,4.287890911102295
+0002,apple,5,4,4,incorrect,dev,0,False,0,direct-cnn,4.462989807128906
+0306,umbrella,5,6,6,incorrect,dev,0,False,0,direct-cnn,4.2951860427856445
+0240,apple,3,3,3,correct,dev,0,False,0,direct-cnn,4.265802383422852
+0071,cat,6,4,,uncertain,dev,0,False,0,direct-cnn,3.992250442504883
+0290,bottle,5,5,5,correct,dev,0,False,0,direct-cnn,3.995543956756592
+0141,backpack,4,3,3,incorrect,dev,0,False,0,direct-cnn,4.364332675933838
+0035,dog,6,6,6,correct,dev,0,False,0,direct-cnn,4.148285865783691
+0017,chair,4,2,2,incorrect,dev,0,False,0,direct-cnn,3.8562536239624023
+0436,toy car,3,2,2,incorrect,dev,0,False,0,direct-cnn,4.046923637390137
+0079,toy car,6,5,5,incorrect,dev,0,False,0,direct-cnn,4.256261825561523
+0401,apple,4,4,4,correct,dev,0,False,0,direct-cnn,4.404024124145508
+0410,bottle,5,5,5,correct,dev,0,False,0,direct-cnn,3.9553990364074707
+0031,cat,6,5,5,incorrect,dev,0,False,0,direct-cnn,4.179318428039551
+0032,dog,3,2,2,incorrect,dev,0,False,0,direct-cnn,3.771501064300537
+0565,cup,4,4,4,correct,dev,0,False,0,direct-cnn,4.092294692993164
+0541,backpack,4,3,3,incorrect,dev,0,False,0,direct-cnn,4.222696304321289
+0108,cat,3,2,2,incorrect,dev,0,False,0,direct-cnn,3.824599266052246
+0176,chair,3,3,3,correct,dev,0,False,0,direct-cnn,3.8467321395874023
+0067,umbrella,6,4,4,incorrect,dev,0,False,0,direct-cnn,4.423646926879883
+0383,backpack,6,6,6,correct,dev,0,False,0,direct-cnn,4.383731842041016
+0237,toy car,4,4,4,correct,dev,0,False,0,direct-cnn,4.341004848480225
+0588,cat,3,3,,uncertain,dev,0,False,0,direct-cnn,4.004247188568115
+0544,umbrella,3,3,3,correct,dev,0,False,0,direct-cnn,4.361072063446045
+0490,bottle,5,5,5,correct,dev,0,False,0,direct-cnn,4.308052062988281
+0097,chair,4,4,4,correct,dev,0,False,0,direct-cnn,4.081499099731445
+0569,bottle,4,4,4,correct,dev,0,False,0,point-unet,4.966975212097168
+0336,chair,3,3,3,correct,dev,0,False,0,point-unet,4.634091377258301
+0369,bottle,4,4,4,correct,dev,0,False,0,point-unet,5.34917688369751
+0360,apple,3,3,3,correct,dev,0,False,0,point-unet,3.300168037414551
+0073,dog,4,4,4,correct,dev,0,False,0,point-unet,4.120452880859375
+0354,dog,5,4,4,incorrect,dev,0,False,0,point-unet,4.533882141113281
+0222,backpack,5,6,6,incorrect,dev,0,False,0,point-unet,6.486546516418457
+0366,cup,5,4,4,incorrect,dev,0,False,0,point-unet,4.332095146179199
+0118,toy car,5,4,4,incorrect,dev,0,False,0,point-unet,4.552127838134766
+0072,dog,3,3,3,correct,dev,0,False,0,point-unet,3.197589874267578
+0540,backpack,3,3,3,correct,dev,0,False,0,point-unet,3.2339518070220947
+0216,chair,3,3,3,correct,dev,0,False,0,point-unet,3.635018825531006
+0038,toy car,5,6,6,incorrect,dev,0,False,0,point-unet,5.893780708312988
+0179,chair,6,3,3,incorrect,dev,0,False,0,point-unet,4.319573402404785
+0339,chair,6,6,6,correct,dev,0,False,0,point-unet,5.67486572265625
+0199,toy car,6,9,9,incorrect,dev,0,False,0,point-unet,4.326748371124268
+0593,dog,4,4,4,correct,dev,0,False,0,point-unet,5.552918434143066
+0420,backpack,3,3,3,correct,dev,0,False,0,point-unet,3.166379928588867
+0027,umbrella,6,6,6,correct,dev,0,False,0,point-unet,5.6838698387146
+0393,dog,4,4,4,correct,dev,0,False,0,point-unet,4.5918073654174805
+0036,toy car,3,3,3,correct,dev,0,False,0,point-unet,3.1814725399017334
+0531,bottle,6,5,5,incorrect,dev,0,False,0,point-unet,4.704078197479248
+0367,cup,6,3,6,correct,dev,0,False,0,point-unet,4.552145481109619
+0178,chair,5,4,,uncertain,dev,0,False,0,point-unet,4.297597885131836
+0465,umbrella,4,2,2,incorrect,dev,0,False,0,point-unet,3.5469791889190674
+0239,toy car,6,6,5,incorrect,dev,0,False,0,point-unet,5.445176124572754
+0286,cup,5,5,5,correct,dev,0,False,0,point-unet,4.871006011962891
+0274,dog,5,3,,uncertain,dev,0,False,0,point-unet,3.7453441619873047
+0061,backpack,4,3,3,incorrect,dev,0,False,0,point-unet,3.33903431892395
+0262,backpack,5,4,4,incorrect,dev,0,False,0,point-unet,4.855053901672363
+0197,toy car,4,4,4,correct,dev,0,False,0,point-unet,4.323486804962158
+0444,cup,3,3,3,correct,dev,0,False,0,point-unet,3.437532424926758
+0349,cat,4,4,4,correct,dev,0,False,0,point-unet,4.612316131591797
+0311,cat,6,4,4,incorrect,dev,0,False,0,point-unet,4.451345920562744
+0315,dog,6,4,4,incorrect,dev,0,False,0,point-unet,4.801780700683594
+0331,bottle,6,6,6,correct,dev,0,False,0,point-unet,4.475433349609375
+0208,bottle,3,3,3,correct,dev,0,False,0,point-unet,3.521155834197998
+0584,umbrella,3,2,2,incorrect,dev,0,False,0,point-unet,3.3944168090820312
+0549,cat,4,3,3,incorrect,dev,0,False,0,point-unet,3.4843363761901855
+0586,umbrella,5,5,5,correct,dev,0,False,0,point-unet,4.357608795166016
+0158,toy car,5,4,4,incorrect,dev,0,False,0,point-unet,4.153300762176514
+0427,umbrella,6,5,,uncertain,dev,0,False,0,point-unet,4.027904510498047
+0270,cat,5,5,5,correct,dev,0,False,0,point-unet,3.7158102989196777
+0030,cat,5,4,5,correct,dev,0,False,0,point-unet,3.916278839111328
+0154,dog,5,5,5,correct,dev,0,False,0,point-unet,4.720208168029785
+0443,apple,6,6,6,correct,dev,0,False,0,point-unet,5.554832458496094
+0258,chair,5,4,4,incorrect,dev,0,False,0,point-unet,3.9825081825256348
+0380,backpack,3,3,3,correct,dev,0,False,0,point-unet,4.311527729034424
+0408,bottle,3,3,3,correct,dev,0,False,0,point-unet,4.46523904800415
+0423,backpack,6,6,6,correct,dev,0,False,0,point-unet,6.2702765464782715
+0042,apple,5,5,5,correct,dev,0,False,0,point-unet,3.7003822326660156
+0002,apple,5,4,4,incorrect,dev,0,False,0,point-unet,4.450915336608887
+0306,umbrella,5,6,6,incorrect,dev,0,False,0,point-unet,5.751124382019043
+0240,apple,3,3,3,correct,dev,0,False,0,point-unet,2.9408011436462402
+0071,cat,6,4,,uncertain,dev,0,False,0,point-unet,4.63028621673584
+0290,bottle,5,5,5,correct,dev,0,False,0,point-unet,4.143397331237793
+0141,backpack,4,3,3,incorrect,dev,0,False,0,point-unet,3.3283629417419434
+0035,dog,6,6,6,correct,dev,0,False,0,point-unet,5.748039722442627
+0017,chair,4,2,2,incorrect,dev,0,False,0,point-unet,4.755419731140137
+0436,toy car,3,2,2,incorrect,dev,0,False,0,point-unet,2.9666671752929688
+0079,toy car,6,5,5,incorrect,dev,0,False,0,point-unet,5.680420398712158
+0401,apple,4,4,4,correct,dev,0,False,0,point-unet,3.9937667846679688
+0410,bottle,5,5,5,correct,dev,0,False,0,point-unet,5.71942138671875
+0031,cat,6,5,5,incorrect,dev,0,False,0,point-unet,3.4571304321289062
+0032,dog,3,2,2,incorrect,dev,0,False,0,point-unet,3.064711093902588
+0565,cup,4,4,4,correct,dev,0,False,0,point-unet,4.898947715759277
+0541,backpack,4,3,3,incorrect,dev,0,False,0,point-unet,2.9843904972076416
+0108,cat,3,2,2,incorrect,dev,0,False,0,point-unet,2.7703375816345215
+0176,chair,3,3,3,correct,dev,0,False,0,point-unet,3.2944464683532715
+0067,umbrella,6,4,4,incorrect,dev,0,False,0,point-unet,4.202301025390625
+0383,backpack,6,6,6,correct,dev,0,False,0,point-unet,5.305212020874023
+0237,toy car,4,4,4,correct,dev,0,False,0,point-unet,3.9694533348083496
+0588,cat,3,3,,uncertain,dev,0,False,0,point-unet,2.8513002395629883
+0544,umbrella,3,3,3,correct,dev,0,False,0,point-unet,3.261260509490967
+0490,bottle,5,5,5,correct,dev,0,False,0,point-unet,5.214688301086426
+0097,chair,4,4,4,correct,dev,0,False,0,point-unet,4.925989627838135
+0569,bottle,4,4,4,correct,dev,0,False,0,human-heatmap,4.0
+0569,bottle,4,4,4,correct,dev,0,False,0,target-only,4.0
+0336,chair,3,3,3,correct,dev,0,False,0,human-heatmap,3.0
+0336,chair,3,3,3,correct,dev,0,False,0,target-only,3.0
+0369,bottle,4,4,4,correct,dev,0,False,0,human-heatmap,4.0
+0369,bottle,4,4,4,correct,dev,0,False,0,target-only,4.0
+0360,apple,3,3,3,correct,dev,0,False,0,human-heatmap,3.0
+0360,apple,3,3,3,correct,dev,0,False,0,target-only,3.0
+0073,dog,4,4,4,correct,dev,0,False,0,human-heatmap,4.0
+0073,dog,4,4,4,correct,dev,0,False,0,target-only,4.0
+0354,dog,5,4,4,incorrect,dev,0,False,0,human-heatmap,4.0
+0354,dog,5,4,4,incorrect,dev,0,False,0,target-only,5.0
+0222,backpack,5,6,6,incorrect,dev,0,False,0,human-heatmap,6.0
+0222,backpack,5,6,6,incorrect,dev,0,False,0,target-only,5.0
+0366,cup,5,4,4,incorrect,dev,0,False,0,human-heatmap,4.0
+0366,cup,5,4,4,incorrect,dev,0,False,0,target-only,5.0
+0118,toy car,5,4,4,incorrect,dev,0,False,0,human-heatmap,4.0
+0118,toy car,5,4,4,incorrect,dev,0,False,0,target-only,5.0
+0072,dog,3,3,3,correct,dev,0,False,0,human-heatmap,3.0
+0072,dog,3,3,3,correct,dev,0,False,0,target-only,3.0
+0540,backpack,3,3,3,correct,dev,0,False,0,human-heatmap,3.0
+0540,backpack,3,3,3,correct,dev,0,False,0,target-only,3.0
+0216,chair,3,3,3,correct,dev,0,False,0,human-heatmap,3.0
+0216,chair,3,3,3,correct,dev,0,False,0,target-only,3.0
+0038,toy car,5,6,6,incorrect,dev,0,False,0,human-heatmap,6.0
+0038,toy car,5,6,6,incorrect,dev,0,False,0,target-only,5.0
+0179,chair,6,3,3,incorrect,dev,0,False,0,human-heatmap,3.0
+0179,chair,6,3,3,incorrect,dev,0,False,0,target-only,6.0
+0339,chair,6,6,6,correct,dev,0,False,0,human-heatmap,6.0
+0339,chair,6,6,6,correct,dev,0,False,0,target-only,6.0
+0199,toy car,6,9,9,incorrect,dev,0,False,0,human-heatmap,9.0
+0199,toy car,6,9,9,incorrect,dev,0,False,0,target-only,6.0
+0593,dog,4,4,4,correct,dev,0,False,0,human-heatmap,4.0
+0593,dog,4,4,4,correct,dev,0,False,0,target-only,4.0
+0420,backpack,3,3,3,correct,dev,0,False,0,human-heatmap,3.0
+0420,backpack,3,3,3,correct,dev,0,False,0,target-only,3.0
+0027,umbrella,6,6,6,correct,dev,0,False,0,human-heatmap,6.0
+0027,umbrella,6,6,6,correct,dev,0,False,0,target-only,6.0
+0393,dog,4,4,4,correct,dev,0,False,0,human-heatmap,4.0
+0393,dog,4,4,4,correct,dev,0,False,0,target-only,4.0
+0036,toy car,3,3,3,correct,dev,0,False,0,human-heatmap,3.0
+0036,toy car,3,3,3,correct,dev,0,False,0,target-only,3.0
+0531,bottle,6,5,5,incorrect,dev,0,False,0,human-heatmap,5.0
+0531,bottle,6,5,5,incorrect,dev,0,False,0,target-only,6.0
+0367,cup,6,3,6,correct,dev,0,False,0,human-heatmap,3.0
+0367,cup,6,3,6,correct,dev,0,False,0,target-only,6.0
+0178,chair,5,4,,uncertain,dev,0,False,0,human-heatmap,4.0
+0178,chair,5,4,,uncertain,dev,0,False,0,target-only,5.0
+0465,umbrella,4,2,2,incorrect,dev,0,False,0,human-heatmap,2.0
+0465,umbrella,4,2,2,incorrect,dev,0,False,0,target-only,4.0
+0239,toy car,6,6,5,incorrect,dev,0,False,0,human-heatmap,6.0
+0239,toy car,6,6,5,incorrect,dev,0,False,0,target-only,6.0
+0286,cup,5,5,5,correct,dev,0,False,0,human-heatmap,5.0
+0286,cup,5,5,5,correct,dev,0,False,0,target-only,5.0
+0274,dog,5,3,,uncertain,dev,0,False,0,human-heatmap,3.0
+0274,dog,5,3,,uncertain,dev,0,False,0,target-only,5.0
+0061,backpack,4,3,3,incorrect,dev,0,False,0,human-heatmap,3.0
+0061,backpack,4,3,3,incorrect,dev,0,False,0,target-only,4.0
+0262,backpack,5,4,4,incorrect,dev,0,False,0,human-heatmap,4.0
+0262,backpack,5,4,4,incorrect,dev,0,False,0,target-only,5.0
+0197,toy car,4,4,4,correct,dev,0,False,0,human-heatmap,4.0
+0197,toy car,4,4,4,correct,dev,0,False,0,target-only,4.0
+0444,cup,3,3,3,correct,dev,0,False,0,human-heatmap,3.0
+0444,cup,3,3,3,correct,dev,0,False,0,target-only,3.0
+0349,cat,4,4,4,correct,dev,0,False,0,human-heatmap,4.0
+0349,cat,4,4,4,correct,dev,0,False,0,target-only,4.0
+0311,cat,6,4,4,incorrect,dev,0,False,0,human-heatmap,4.0
+0311,cat,6,4,4,incorrect,dev,0,False,0,target-only,6.0
+0315,dog,6,4,4,incorrect,dev,0,False,0,human-heatmap,4.0
+0315,dog,6,4,4,incorrect,dev,0,False,0,target-only,6.0
+0331,bottle,6,6,6,correct,dev,0,False,0,human-heatmap,6.0
+0331,bottle,6,6,6,correct,dev,0,False,0,target-only,6.0
+0208,bottle,3,3,3,correct,dev,0,False,0,human-heatmap,3.0
+0208,bottle,3,3,3,correct,dev,0,False,0,target-only,3.0
+0584,umbrella,3,2,2,incorrect,dev,0,False,0,human-heatmap,2.0
+0584,umbrella,3,2,2,incorrect,dev,0,False,0,target-only,3.0
+0549,cat,4,3,3,incorrect,dev,0,False,0,human-heatmap,3.0
+0549,cat,4,3,3,incorrect,dev,0,False,0,target-only,4.0
+0586,umbrella,5,5,5,correct,dev,0,False,0,human-heatmap,5.0
+0586,umbrella,5,5,5,correct,dev,0,False,0,target-only,5.0
+0158,toy car,5,4,4,incorrect,dev,0,False,0,human-heatmap,4.0
+0158,toy car,5,4,4,incorrect,dev,0,False,0,target-only,5.0
+0427,umbrella,6,5,,uncertain,dev,0,False,0,human-heatmap,5.0
+0427,umbrella,6,5,,uncertain,dev,0,False,0,target-only,6.0
+0270,cat,5,5,5,correct,dev,0,False,0,human-heatmap,5.0
+0270,cat,5,5,5,correct,dev,0,False,0,target-only,5.0
+0030,cat,5,4,5,correct,dev,0,False,0,human-heatmap,4.0
+0030,cat,5,4,5,correct,dev,0,False,0,target-only,5.0
+0154,dog,5,5,5,correct,dev,0,False,0,human-heatmap,5.0
+0154,dog,5,5,5,correct,dev,0,False,0,target-only,5.0
+0443,apple,6,6,6,correct,dev,0,False,0,human-heatmap,6.0
+0443,apple,6,6,6,correct,dev,0,False,0,target-only,6.0
+0258,chair,5,4,4,incorrect,dev,0,False,0,human-heatmap,4.0
+0258,chair,5,4,4,incorrect,dev,0,False,0,target-only,5.0
+0380,backpack,3,3,3,correct,dev,0,False,0,human-heatmap,3.0
+0380,backpack,3,3,3,correct,dev,0,False,0,target-only,3.0
+0408,bottle,3,3,3,correct,dev,0,False,0,human-heatmap,3.0
+0408,bottle,3,3,3,correct,dev,0,False,0,target-only,3.0
+0423,backpack,6,6,6,correct,dev,0,False,0,human-heatmap,6.0
+0423,backpack,6,6,6,correct,dev,0,False,0,target-only,6.0
+0042,apple,5,5,5,correct,dev,0,False,0,human-heatmap,5.0
+0042,apple,5,5,5,correct,dev,0,False,0,target-only,5.0
+0002,apple,5,4,4,incorrect,dev,0,False,0,human-heatmap,4.0
+0002,apple,5,4,4,incorrect,dev,0,False,0,target-only,5.0
+0306,umbrella,5,6,6,incorrect,dev,0,False,0,human-heatmap,6.0
+0306,umbrella,5,6,6,incorrect,dev,0,False,0,target-only,5.0
+0240,apple,3,3,3,correct,dev,0,False,0,human-heatmap,3.0
+0240,apple,3,3,3,correct,dev,0,False,0,target-only,3.0
+0071,cat,6,4,,uncertain,dev,0,False,0,human-heatmap,4.0
+0071,cat,6,4,,uncertain,dev,0,False,0,target-only,6.0
+0290,bottle,5,5,5,correct,dev,0,False,0,human-heatmap,5.0
+0290,bottle,5,5,5,correct,dev,0,False,0,target-only,5.0
+0141,backpack,4,3,3,incorrect,dev,0,False,0,human-heatmap,3.0
+0141,backpack,4,3,3,incorrect,dev,0,False,0,target-only,4.0
+0035,dog,6,6,6,correct,dev,0,False,0,human-heatmap,6.0
+0035,dog,6,6,6,correct,dev,0,False,0,target-only,6.0
+0017,chair,4,2,2,incorrect,dev,0,False,0,human-heatmap,2.0
+0017,chair,4,2,2,incorrect,dev,0,False,0,target-only,4.0
+0436,toy car,3,2,2,incorrect,dev,0,False,0,human-heatmap,2.0
+0436,toy car,3,2,2,incorrect,dev,0,False,0,target-only,3.0
+0079,toy car,6,5,5,incorrect,dev,0,False,0,human-heatmap,5.0
+0079,toy car,6,5,5,incorrect,dev,0,False,0,target-only,6.0
+0401,apple,4,4,4,correct,dev,0,False,0,human-heatmap,4.0
+0401,apple,4,4,4,correct,dev,0,False,0,target-only,4.0
+0410,bottle,5,5,5,correct,dev,0,False,0,human-heatmap,5.0
+0410,bottle,5,5,5,correct,dev,0,False,0,target-only,5.0
+0031,cat,6,5,5,incorrect,dev,0,False,0,human-heatmap,5.0
+0031,cat,6,5,5,incorrect,dev,0,False,0,target-only,6.0
+0032,dog,3,2,2,incorrect,dev,0,False,0,human-heatmap,2.0
+0032,dog,3,2,2,incorrect,dev,0,False,0,target-only,3.0
+0565,cup,4,4,4,correct,dev,0,False,0,human-heatmap,4.0
+0565,cup,4,4,4,correct,dev,0,False,0,target-only,4.0
+0541,backpack,4,3,3,incorrect,dev,0,False,0,human-heatmap,3.0
+0541,backpack,4,3,3,incorrect,dev,0,False,0,target-only,4.0
+0108,cat,3,2,2,incorrect,dev,0,False,0,human-heatmap,2.0
+0108,cat,3,2,2,incorrect,dev,0,False,0,target-only,3.0
+0176,chair,3,3,3,correct,dev,0,False,0,human-heatmap,3.0
+0176,chair,3,3,3,correct,dev,0,False,0,target-only,3.0
+0067,umbrella,6,4,4,incorrect,dev,0,False,0,human-heatmap,4.0
+0067,umbrella,6,4,4,incorrect,dev,0,False,0,target-only,6.0
+0383,backpack,6,6,6,correct,dev,0,False,0,human-heatmap,6.0
+0383,backpack,6,6,6,correct,dev,0,False,0,target-only,6.0
+0237,toy car,4,4,4,correct,dev,0,False,0,human-heatmap,4.0
+0237,toy car,4,4,4,correct,dev,0,False,0,target-only,4.0
+0588,cat,3,3,,uncertain,dev,0,False,0,human-heatmap,3.0
+0588,cat,3,3,,uncertain,dev,0,False,0,target-only,3.0
+0544,umbrella,3,3,3,correct,dev,0,False,0,human-heatmap,3.0
+0544,umbrella,3,3,3,correct,dev,0,False,0,target-only,3.0
+0490,bottle,5,5,5,correct,dev,0,False,0,human-heatmap,5.0
+0490,bottle,5,5,5,correct,dev,0,False,0,target-only,5.0
+0097,chair,4,4,4,correct,dev,0,False,0,human-heatmap,4.0
+0097,chair,4,4,4,correct,dev,0,False,0,target-only,4.0

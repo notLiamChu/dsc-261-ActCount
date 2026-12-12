@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SD3.5 early numeracy figures</title>
+<style>body{font:16px/1.5 system-ui,sans-serif;color:#152334;background:#f4f7fa;margin:0 auto;max-width:1200px;padding:24px}h1{line-height:1.2}figure{margin:24px 0;padding:18px;background:white;border:1px solid #dce3ea;border-radius:10px}img{display:block;width:100%;height:auto}figcaption{color:#526174;margin-top:12px}a{color:#185f89}</style>
+<h1>SD3.5 early numeracy: initial results</h1>
+<p>20% denoising, Block 20 cumulative PCA48 heatmaps. Human uses manually annotated heatmap counts; target-only predicts the requested count. Neither is a trained model.</p>
+<figure><img src="performance_summary.svg" alt="Bar charts comparing exact count, count error, and within-cell AUROC for CNN, U-Net, human count, and target-only baseline in CV and test"><figcaption>Figure 1. Comparison against certain final-image reviews. CV has 347 examples; test has 89. Exact-count whiskers are Wilson 95% intervals. Test within-cell AUROC uses 11 pairs.</figcaption></figure>
+<figure><img src="count_compression_cv.svg" alt="Scatter plot of predicted count versus human heatmap count"><figcaption>Figure 2. Out-of-fold development predictions versus the human heatmap count. The ideal diagonal shows what the human count predicts by definition. Counts above six have few examples.</figcaption></figure>
+<p><a href="performance_summary.svg" download>Download Figure 1 SVG</a> · <a href="count_compression_cv.svg" download>Download Figure 2 SVG</a> · <a href="performance_summary.csv" download>Download values CSV</a></p>
+<p>Interpretation caveats: uncertain final-image reviews and the 55 PCA reference IDs are excluded. Some heatmap annotations were revised after final counts were discussed. The held-out test has already been inspected, so further model selection should use development CV.</p>
+</html>

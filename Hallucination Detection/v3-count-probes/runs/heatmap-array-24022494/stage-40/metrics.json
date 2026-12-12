@@ -1,0 +1,104 @@
+[
+  {
+    "stage": 40,
+    "model": "target",
+    "cv": {
+      "n": 432,
+      "correct": 255,
+      "incorrect": 177,
+      "count_mae": 0.5763888888888888,
+      "count_exact": 0.5902777777777778,
+      "count_within_one": 0.8634259259259259,
+      "correctness_accuracy": 0.5902777777777778,
+      "correctness_balanced_accuracy": 0.5,
+      "correctness_auroc": 0.5,
+      "within_cell_auroc": 0.5,
+      "within_cell_pairs": 93
+    }
+  },
+  {
+    "stage": 40,
+    "model": "prompt-hist",
+    "cv": {
+      "n": 432,
+      "correct": 255,
+      "incorrect": 177,
+      "count_mae": 0.6053038752741284,
+      "count_exact": 0.5949074074074074,
+      "count_within_one": 0.8680555555555556,
+      "correctness_accuracy": 0.6990740740740741,
+      "correctness_balanced_accuracy": 0.6759720837487537,
+      "correctness_auroc": 0.7761825634208486,
+      "within_cell_auroc": 0.5,
+      "within_cell_pairs": 93
+    }
+  },
+  {
+    "stage": 40,
+    "model": "energy-3",
+    "cv": {
+      "n": 432,
+      "correct": 255,
+      "incorrect": 177,
+      "count_mae": 0.8046337487520995,
+      "count_exact": 0.5092592592592593,
+      "count_within_one": 0.7777777777777778,
+      "correctness_accuracy": 0.6851851851851852,
+      "correctness_balanced_accuracy": 0.7039548022598869,
+      "correctness_auroc": 0.7846017503046416,
+      "within_cell_auroc": 0.7204301075268817,
+      "within_cell_pairs": 93
+    }
+  },
+  {
+    "stage": 40,
+    "model": "energy-12",
+    "cv": {
+      "n": 432,
+      "correct": 255,
+      "incorrect": 177,
+      "count_mae": 0.7897486714301286,
+      "count_exact": 0.5393518518518519,
+      "count_within_one": 0.7731481481481481,
+      "correctness_accuracy": 0.7106481481481481,
+      "correctness_balanced_accuracy": 0.7255234297108675,
+      "correctness_auroc": 0.7988922122521325,
+      "within_cell_auroc": 0.7419354838709677,
+      "within_cell_pairs": 93
+    }
+  },
+  {
+    "stage": 40,
+    "model": "energy-48",
+    "cv": {
+      "n": 432,
+      "correct": 255,
+      "incorrect": 177,
+      "count_mae": 0.8043626800731376,
+      "count_exact": 0.5509259259259259,
+      "count_within_one": 0.7592592592592593,
+      "correctness_accuracy": 0.7106481481481481,
+      "correctness_balanced_accuracy": 0.7246593552675308,
+      "correctness_auroc": 0.7988035892323031,
+      "within_cell_auroc": 0.7311827956989247,
+      "within_cell_pairs": 93
+    }
+  },
+  {
+    "stage": 40,
+    "model": "energy-all",
+    "cv": {
+      "n": 432,
+      "correct": 255,
+      "incorrect": 177,
+      "count_mae": 0.7869348730202075,
+      "count_exact": 0.5578703703703703,
+      "count_within_one": 0.7569444444444444,
+      "correctness_accuracy": 0.7175925925925926,
+      "correctness_balanced_accuracy": 0.7331339315387172,
+      "correctness_auroc": 0.8109449429489309,
+      "within_cell_auroc": 0.7204301075268817,
+      "within_cell_pairs": 93
+    }
+  }
+]

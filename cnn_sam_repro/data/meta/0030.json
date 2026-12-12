@@ -1,0 +1,109 @@
+{
+  "id": "0030",
+  "prompt": "A studio photograph of exactly five cats on a plain white background. Each subject is fully visible, separate from the others, and easy to count. No other objects or text.",
+  "object_class": "cat",
+  "target_count": 5,
+  "replicate": 0,
+  "seed": 1307049736454475895,
+  "model_id": "stabilityai/stable-diffusion-3.5-medium",
+  "num_inference_steps": 40,
+  "guidance_scale": 4.5,
+  "feature_block": 20,
+  "feature_spatial_size": 48,
+  "feature_percentages": [
+    0,
+    10,
+    20,
+    30,
+    40,
+    50
+  ],
+  "latent_percentages": [
+    0,
+    10,
+    20,
+    30,
+    40,
+    50,
+    100
+  ],
+  "latent_dtype": "torch.bfloat16",
+  "dataset_version": "sd35-numeracy-smoke-v3",
+  "manifest_index": 30,
+  "scheduler": "FlowMatchEulerDiscreteScheduler",
+  "latent_shape_chw": [
+    16,
+    128,
+    128
+  ],
+  "latent_representation": "scheduler_state_before_vae_scaling",
+  "vae_scaling_factor": 1.5305,
+  "vae_shift_factor": 0.0609,
+  "feature_keys": [
+    "block20_000",
+    "block20_010",
+    "block20_020",
+    "block20_030",
+    "block20_040",
+    "block20_050"
+  ],
+  "feature_shape_chw": [
+    1536,
+    48,
+    48
+  ],
+  "feature_representation": "conditional CFG image tokens after transformer block; bilinear resized; no PCA",
+  "feature_step_semantics": "block feature before denoising step at given percent completed",
+  "snapshots": [
+    {
+      "percent": 0,
+      "completed_steps": 0,
+      "latent_scheduler_timestep": null,
+      "feature_scheduler_timestep": 1000.0
+    },
+    {
+      "percent": 10,
+      "completed_steps": 4,
+      "latent_scheduler_timestep": 973.0582275390625,
+      "feature_scheduler_timestep": 963.4207153320312
+    },
+    {
+      "percent": 20,
+      "completed_steps": 8,
+      "latent_scheduler_timestep": 932.2698974609375,
+      "feature_scheduler_timestep": 921.066650390625
+    },
+    {
+      "percent": 30,
+      "completed_steps": 12,
+      "latent_scheduler_timestep": 884.63720703125,
+      "feature_scheduler_timestep": 871.4534301757812
+    },
+    {
+      "percent": 40,
+      "completed_steps": 16,
+      "latent_scheduler_timestep": 828.2796630859375,
+      "feature_scheduler_timestep": 812.53955078125
+    },
+    {
+      "percent": 50,
+      "completed_steps": 20,
+      "latent_scheduler_timestep": 760.55859375,
+      "feature_scheduler_timestep": 741.4395751953125
+    },
+    {
+      "percent": 100,
+      "completed_steps": 40,
+      "latent_scheduler_timestep": 8.928571701049805
+    }
+  ],
+  "image_shape_hwc": [
+    1024,
+    1024,
+    3
+  ],
+  "software": {
+    "torch": "2.8.0+cu128",
+    "diffusers": "0.37.0"
+  }
+}

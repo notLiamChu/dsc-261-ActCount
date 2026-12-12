@@ -1,0 +1,172 @@
+[
+  {
+    "path": "Archive/annotation-history/FIRST_99_ANNOTATION_REVIEW.md",
+    "source": "Archive/annotation-history/FIRST_99_ANNOTATION_REVIEW.md",
+    "reason": "Superseded component prose omitted; repository documentation follows final-report procedures."
+  },
+  {
+    "path": "Archive/annotation-history/FULL_20_ANNOTATION_COMPARISON-original-export.md",
+    "source": "Archive/annotation-history/FULL_20_ANNOTATION_COMPARISON-original-export.md",
+    "reason": "Superseded component prose omitted; repository documentation follows final-report procedures."
+  },
+  {
+    "path": "Archive/annotation-history/README.md",
+    "source": "Archive/annotation-history/README.md",
+    "reason": "Superseded component prose omitted; repository documentation follows final-report procedures."
+  },
+  {
+    "path": "Data Generation/smoke-v3/README-WORKSPACE.md",
+    "source": "Data Generation/smoke-v3/README.md",
+    "reason": "Superseded component prose omitted; repository documentation follows final-report procedures."
+  },
+  {
+    "path": "Data Generation/smoke-v3/README.md",
+    "source": "sd35-numeracy-data-generation/README.md",
+    "reason": "Superseded component prose omitted; repository documentation follows final-report procedures."
+  },
+  {
+    "path": "Data Generation/smoke-v3/TEAM_WALKTHROUGH.md",
+    "source": "sd35-numeracy-data-generation/TEAM_WALKTHROUGH.md",
+    "reason": "Superseded component prose omitted; repository documentation follows final-report procedures."
+  },
+  {
+    "path": "Data Generation/smoke-v3/TEAM_WALKTHROUGH.md",
+    "source": "Data Generation/smoke-v3/TEAM_WALKTHROUGH.md",
+    "reason": "Superseded component prose omitted; repository documentation follows final-report procedures."
+  },
+  {
+    "path": "Data Generation/smoke-v3/docs/DELTA_SETUP.md",
+    "source": "sd35-numeracy-data-generation/docs/DELTA_SETUP.md",
+    "reason": "Superseded component prose omitted; repository documentation follows final-report procedures."
+  },
+  {
+    "path": "Hallucination Detection/v3-count-probes/CORRECTNESS_EXPERIMENT.md",
+    "source": "Hallucination Detection/v3-count-probes/CORRECTNESS_EXPERIMENT.md",
+    "reason": "Superseded component prose omitted; repository documentation follows final-report procedures."
+  },
+  {
+    "path": "Hallucination Detection/v3-count-probes/CORRECTNESS_RESULTS_REVIEW.md",
+    "source": "Hallucination Detection/v3-count-probes/CORRECTNESS_RESULTS_REVIEW.md",
+    "reason": "Superseded component prose omitted; repository documentation follows final-report procedures."
+  },
+  {
+    "path": "Hallucination Detection/v3-count-probes/HEATMAP_EXPERIMENT.md",
+    "source": "Hallucination Detection/v3-count-probes/HEATMAP_EXPERIMENT.md",
+    "reason": "Superseded component prose omitted; repository documentation follows final-report procedures."
+  },
+  {
+    "path": "Hallucination Detection/v3-count-probes/HEATMAP_RESULTS_REVIEW.md",
+    "source": "Hallucination Detection/v3-count-probes/HEATMAP_RESULTS_REVIEW.md",
+    "reason": "Superseded component prose omitted; repository documentation follows final-report procedures."
+  },
+  {
+    "path": "Hallucination Detection/v3-count-probes/PROMPT_BLIND_MOBILE_EXPERIMENT.md",
+    "source": "Hallucination Detection/v3-count-probes/PROMPT_BLIND_MOBILE_EXPERIMENT.md",
+    "reason": "Superseded component prose omitted; repository documentation follows final-report procedures."
+  },
+  {
+    "path": "Hallucination Detection/v3-count-probes/README.md",
+    "source": "Hallucination Detection/v3-count-probes/README.md",
+    "reason": "Superseded component prose omitted; repository documentation follows final-report procedures."
+  },
+  {
+    "path": "Hallucination Detection/v3-count-probes/RESULTS_REVIEW.md",
+    "source": "Hallucination Detection/v3-count-probes/RESULTS_REVIEW.md",
+    "reason": "Superseded component prose omitted; repository documentation follows final-report procedures."
+  },
+  {
+    "path": "Hallucination Detection/v3-density-count/ALIGNED_SPLITS.md",
+    "source": "Hallucination Detection/v3-density-count/ALIGNED_SPLITS.md",
+    "reason": "Superseded component prose omitted; repository documentation follows final-report procedures."
+  },
+  {
+    "path": "Hallucination Detection/v3-density-count/README.md",
+    "source": "Hallucination Detection/v3-density-count/README.md",
+    "reason": "Superseded component prose omitted; repository documentation follows final-report procedures."
+  },
+  {
+    "path": "Hallucination Detection/v3-density-count/RESULTS_REVIEW_24218867.md",
+    "source": "Hallucination Detection/v3-density-count/RESULTS_REVIEW_24218867.md",
+    "reason": "Superseded component prose omitted; repository documentation follows final-report procedures."
+  },
+  {
+    "path": "Hallucination Detection/v3-density-count/report/experiments_methods_results.tex",
+    "source": "Hallucination Detection/v3-density-count/report/experiments_methods_results.tex",
+    "reason": "Superseded component prose omitted; repository documentation follows final-report procedures."
+  },
+  {
+    "path": "Hallucination Detection/v3-heatmap-annotations/ASSISTANT_FIRST_PASS_20.md",
+    "source": "Hallucination Detection/v3-heatmap-annotations/ASSISTANT_FIRST_PASS_20.md",
+    "reason": "Superseded component prose omitted; repository documentation follows final-report procedures."
+  },
+  {
+    "path": "Hallucination Detection/v3-heatmap-annotations/README.md",
+    "source": "Hallucination Detection/v3-heatmap-annotations/README.md",
+    "reason": "Superseded component prose omitted; repository documentation follows final-report procedures."
+  },
+  {
+    "path": "Hallucination Detection/v3-heatmap-annotations/README_FULL_20.md",
+    "source": "Hallucination Detection/v3-heatmap-annotations/README_FULL_20.md",
+    "reason": "Superseded component prose omitted; repository documentation follows final-report procedures."
+  },
+  {
+    "path": "Hallucination Detection/v3-pretrained-density/README.md",
+    "source": "Hallucination Detection/v3-pretrained-density/README.md",
+    "reason": "Superseded component prose omitted; repository documentation follows final-report procedures."
+  },
+  {
+    "path": "Hallucination Detection/v3-vlm-count/README.md",
+    "source": "Hallucination Detection/v3-vlm-count/README.md",
+    "reason": "Superseded component prose omitted; repository documentation follows final-report procedures."
+  },
+  {
+    "path": "Hallucination Detection/v3-vlm-timecourse/README.md",
+    "source": "Hallucination Detection/v3-vlm-timecourse/README.md",
+    "reason": "Superseded component prose omitted; repository documentation follows final-report procedures."
+  },
+  {
+    "path": "Hallucination Detection/v3-vlm-timecourse/results-fold-0/README.txt",
+    "source": "Hallucination Detection/v3-vlm-timecourse/results-fold-0/README.txt",
+    "reason": "Superseded component prose omitted; repository documentation follows final-report procedures."
+  },
+  {
+    "path": "Hallucination Detection/v3-vlm-timecourse/share-fold-0/README.txt",
+    "source": "Hallucination Detection/v3-vlm-timecourse/share-fold-0/README.txt",
+    "reason": "Superseded component prose omitted; repository documentation follows final-report procedures."
+  },
+  {
+    "path": "Shares/README.md",
+    "source": "Shares/README.md",
+    "reason": "Superseded component prose omitted; repository documentation follows final-report procedures."
+  },
+  {
+    "path": "Shares/v3-annotation/README.md",
+    "source": "Shares/v3-annotation/README.md",
+    "reason": "Superseded component prose omitted; repository documentation follows final-report procedures."
+  },
+  {
+    "path": "cnn_sam_repro/README.md",
+    "source": "cnn_sam_repro.zip!cnn_sam_repro/README.md",
+    "reason": "Superseded component prose omitted; repository documentation follows final-report procedures."
+  },
+  {
+    "path": "cnn_sam_repro/data/sd35-numeracy-v3-share/README-ANNOTATED.txt",
+    "source": "cnn_sam_repro.zip!cnn_sam_repro/data/sd35-numeracy-v3-share/README-ANNOTATED.txt",
+    "reason": "Superseded component prose omitted; repository documentation follows final-report procedures."
+  },
+  {
+    "path": "cnn_sam_repro/data/sd35-numeracy-v3-share/README.txt",
+    "source": "cnn_sam_repro.zip!cnn_sam_repro/data/sd35-numeracy-v3-share/README.txt",
+    "reason": "Superseded component prose omitted; repository documentation follows final-report procedures."
+  },
+  {
+    "path": "cnn_sam_repro/ext/molmo2/README.txt",
+    "source": "cnn_sam_repro.zip!cnn_sam_repro/ext/molmo2/README.txt",
+    "reason": "Superseded component prose omitted; repository documentation follows final-report procedures."
+  },
+  {
+    "path": "cnn_sam_repro/out/splits/README.txt",
+    "source": "cnn_sam_repro.zip!cnn_sam_repro/out/splits/README.txt",
+    "reason": "Superseded component prose omitted; repository documentation follows final-report procedures."
+  }
+]

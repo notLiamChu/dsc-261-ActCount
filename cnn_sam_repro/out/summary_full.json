@@ -1,0 +1,98 @@
+{
+ "n_images": 600,
+ "tau": 0.5,
+ "min_area": 0.005,
+ "count_agreement": {
+  "with_area_filter": {
+   "exact": 0.9740740740740741,
+   "within1": 0.9925925925925926,
+   "mae": 0.03518518518518519,
+   "status_agreement": 0.987037037037037
+  },
+  "no_area_filter": {
+   "exact": 0.9703703703703703,
+   "within1": 0.9851851851851852
+  },
+  "n": 540
+ },
+ "exact_by": {
+  "class=apple": {
+   "exact": 1.0,
+   "n": 60
+  },
+  "class=backpack": {
+   "exact": 1.0,
+   "n": 57
+  },
+  "class=book": {
+   "exact": 0.8627450980392157,
+   "n": 51
+  },
+  "class=bottle": {
+   "exact": 0.9830508474576272,
+   "n": 59
+  },
+  "class=cat": {
+   "exact": 0.9629629629629629,
+   "n": 54
+  },
+  "class=chair": {
+   "exact": 1.0,
+   "n": 56
+  },
+  "class=cup": {
+   "exact": 0.9811320754716981,
+   "n": 53
+  },
+  "class=dog": {
+   "exact": 0.9824561403508771,
+   "n": 57
+  },
+  "class=toy car": {
+   "exact": 1.0,
+   "n": 47
+  },
+  "class=umbrella": {
+   "exact": 0.9565217391304348,
+   "n": 46
+  },
+  "target=3": {
+   "exact": 0.9640287769784173,
+   "n": 139
+  },
+  "target=4": {
+   "exact": 0.9772727272727273,
+   "n": 132
+  },
+  "target=5": {
+   "exact": 0.9926470588235294,
+   "n": 136
+  },
+  "target=6": {
+   "exact": 0.9624060150375939,
+   "n": 133
+  }
+ },
+ "sam_minus_human": {
+  "0": 526,
+  "1": 10,
+  "2": 3,
+  "3": 1
+ },
+ "instances": {
+  "total": 2595,
+  "per_image_mean": 4.325,
+  "mask_area_pct_median": 5.438902378082275,
+  "cells48_median": 125.31231689453125,
+  "score_median": 0.9733204245567322
+ },
+ "alignment_20pct": {
+  "n_images": 599,
+  "pc1_auc_mean": 0.988303565772791,
+  "pc1_auc_median": 0.9946262660512046,
+  "pc1_auc_p10": 0.9709528302684561,
+  "pc1_sign_consistent_frac": 1.0,
+  "evr_top3": 0.5732802994682381,
+  "evr_top48": 0.8312518087020484
+ }
+}

@@ -1,0 +1,27 @@
+{
+  "data_root": "/work/hdd/bbjr/lchu4/sd35-numeracy-v3",
+  "reviews": "/u/lchu4/sd35-v3-mobile-count/sd35-v3-reviews.json",
+  "splits": "/u/lchu4/sd35-v3-mobile-count/splits.csv",
+  "weights_file": "/u/lchu4/sd35-v3-mobile-count/weights/mobilenet_v3_small_imagenet1k_v1.pth",
+  "output_dir": "/u/lchu4/sd35-v3-mobile-count/runs/mobile-array-24132146/stage-30",
+  "stage": 30,
+  "pca_channels": 48,
+  "pca_pixels_per_image": 128,
+  "image_size": 192,
+  "frozen_epochs": 20,
+  "tuned_epochs": 8,
+  "batch_size": 16,
+  "seed": 42,
+  "device": "cuda",
+  "validate_only": false,
+  "models": [
+    "energy-frozen",
+    "energy-tuned",
+    "signed3-frozen",
+    "signed3-tuned"
+  ],
+  "device_resolved": "cuda",
+  "network_input": "Block 20 PCA maps only; no prompt/class/requested count",
+  "test_used": false,
+  "development_examples": 432
+}

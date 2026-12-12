@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700" role="img" aria-label="Exact final-image count comparison">
+<rect width="1600" height="700" fill="#ffffff"/>
+<rect x="55" y="30" width="1490" height="640" rx="16" fill="#ffffff" stroke="#dbe2e8" stroke-width="2"/>
+<text x="105" y="106" fill="#172638" font-family="Segoe UI,Arial,sans-serif" font-size="45" font-weight="750">Exact final-image count</text>
+<text x="105" y="150" fill="#5d6b7a" font-family="Segoe UI,Arial,sans-serif" font-size="23">20% PCA heatmaps</text>
+<line x1="440" y1="205" x2="440" y2="580" stroke="#dbe2e8" stroke-width="1"/><text x="440" y="625" fill="#66778a" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="19">0%</text>
+<line x1="653" y1="205" x2="653" y2="580" stroke="#dbe2e8" stroke-width="1"/><text x="653" y="625" fill="#66778a" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="19">25%</text>
+<line x1="866" y1="205" x2="866" y2="580" stroke="#dbe2e8" stroke-width="1"/><text x="866" y="625" fill="#66778a" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="19">50%</text>
+<line x1="1079" y1="205" x2="1079" y2="580" stroke="#dbe2e8" stroke-width="1"/><text x="1079" y="625" fill="#66778a" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="19">75%</text>
+<line x1="1292" y1="205" x2="1292" y2="580" stroke="#dbe2e8" stroke-width="1"/><text x="1292" y="625" fill="#66778a" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="19">100%</text>
+<text x="104" y="275" fill="#172638" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="650">Human annotated</text>
+<rect x="440" y="245" width="852" height="42" rx="6" fill="#edf2f7"/>
+<rect x="440" y="245" width="831.0" height="42" rx="6" fill="#f7c36b"/>
+<text x="1480" y="278" text-anchor="end" fill="#172638" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="750">97.5%</text>
+<text x="104" y="385" fill="#172638" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="650">Molmo2-4B</text>
+<rect x="440" y="355" width="852" height="42" rx="6" fill="#edf2f7"/>
+<rect x="440" y="355" width="724.3" height="42" rx="6" fill="#43c6ae"/>
+<text x="1480" y="388" text-anchor="end" fill="#172638" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="750">85.0%</text>
+<text x="104" y="495" fill="#172638" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="650">Guessing target</text>
+<rect x="440" y="465" width="852" height="42" rx="6" fill="#edf2f7"/>
+<rect x="440" y="465" width="523.1" height="42" rx="6" fill="#93a5b9"/>
+<text x="1480" y="498" text-anchor="end" fill="#172638" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="750">61.4%</text>
+</svg>
